@@ -1,0 +1,2025 @@
+# Rain Strap English display resources. Literal \n represents a line break.
+外观主题	Appearance
+主页	Home
+启动资源	Launch resources
+游戏资源	Game resources
+启动器	Launcher
+账户	Accounts
+帮助	Help
+升级启动器	Launcher updates
+找到 Rain Strap 常用操作的位置。	Find the Rain Strap controls you need.
+第一次启动	Launching for the first time
+在主页填写游戏 ID 或链接，保存偏好后返回小面板，点击开始游戏。	Enter a game ID or link on Home. Save your preferences, return to the compact panel, and select Start game.
+打开主页	Open Home
+登录多个账号	Signing in to multiple accounts
+在账号多开中添加账号，打开各自的登录窗口。登录后可用这些独立的浏览器资料打开 Roblox。	Add accounts under Multiple accounts and sign in to each one in its own window. Then launch Roblox from those separate browser profiles.
+打开账号多开	Open Multiple accounts
+管理 Roblox 客户端	Managing the Roblox client
+在设置的客户端部署区可以下载 Roblox、查看安装位置和清理缓存。	In Settings, open Client deployment to download Roblox, find its installation, or clear its cache.
+打开客户端部署	Open Client deployment
+核心	Core
+配置	Configuration
+附加资源	Extra resources
+客户端部署	Client deployment
+启动器设置	Launcher settings
+窗口行为	Window behavior
+下载 Roblox 版本，管理客户端的位置和缓存。	Download Roblox versions and manage the client location and cache.
+管理窗口行为、Roblox 客户端和 Rain Strap 更新。	Manage window behavior, the Roblox client, and Rain Strap updates.
+设置游戏启动目标、浏览器和崩溃守护。	Set the game to launch, choose a browser, and configure crash recovery.
+Roblox 音量	Roblox volume
+画质预设	Graphics presets
+DPI 缩放	DPI scaling
+多开服务	Multi-instance service
+账号管理	Account management
+截图与录像	Screenshots and recordings
+模组管理	Mod management
+主题与字体	Theme and font
+自定义主题	Custom theme
+编辑	Edit
+删除	Delete
+Rain Strap · 启动 Roblox	Rain Strap · Launch Roblox
+正在启动 Roblox	Starting Roblox
+正在查找本地客户端…	Finding the local client…
+继续启动	Continue
+取消	Cancel
+Roblox 已在运行	Roblox is already running
+继续启动可能导致现有 Roblox 会话退出。需要多账号同时运行时，请先在设置中启用多开。	Continuing may close the current Roblox session. Enable multiple instances in Settings first to run several accounts.
+已提交启动请求，正在等待游戏窗口…	Launch requested. Waiting for the game window…
+停止等待	Stop waiting
+启动未完成	Launch incomplete
+关闭	Close
+正在检查 Roblox 最新版本…	Checking for Roblox updates…
+尚未安装 Roblox。请在 Rain Strap 的启动设置 → 本地客户端中下载客户端。	Roblox is not installed. Download it in Rain Strap → Launch → Local client.
+打开启动器	Open launcher
+正在校验 Roblox 官方客户端签名…	Verifying the official Roblox signature…
+正在打开本地 Roblox 客户端…	Opening the local Roblox client…
+Roblox 窗口已打开	Roblox window opened
+暂未检测到新的游戏窗口。若 Roblox 已打开可关闭此页；否则请检查客户端版本或网络后重试。	No new game window detected yet. Close this page if Roblox is open; otherwise check your client version and connection, then try again.
+Roblox 启动请求已发送，但等待窗口时发生错误。请检查游戏窗口。	The launch request was sent, but an error occurred while waiting. Check your game window.
+无法启动 Roblox，请检查客户端是否完整、签名是否有效以及文件访问权限。	Unable to start Roblox. Check the installation, digital signature and file permissions.
+无法识别这个 Roblox 启动链接（RS-LINK）。请重新点击官方网页的 Play。	Unrecognized Roblox launch link (RS-LINK). Click Play on the official website again.
+Rain Strap 启动页面无法打开（RS-UI：	Unable to open the Rain Strap launch page (RS-UI: 
+）。请重开 Rain Strap 后重试。	). Restart Rain Strap and try again.
+下载失败：	Download failed: 
+本地客户端	Local client
+下载位置将在首次下载时创建，可随时更改。	The client folder is created on the first download. You can change it anytime.
+下载客户端	Download client
+更改客户端资源位置	Change client location
+选择资源父目录，将在其中使用 RainStrapClient 子目录。已有 Rain Strap 资源会复制并切换，原目录保留。	Select a parent folder for RainStrapClient. Existing resources will be copied and the original folder kept.
+正在复制并切换客户端资源位置…	Copying resources to the new client location…
+已切换到 	Location changed to 
+。原资源目录保留，可确认运行正常后自行处理。	. The original folder is kept. You can remove it after confirming everything works.
+清理缓存	Clear cache
+打开客户端位置	Open client folder
+尚未下载客户端，请先下载或更改资源位置。	No client downloaded yet. Download it or change the resource location first.
+打开失败：	Could not open: 
+网页启动已接管 · Play 与私服链接会显示 Rain Strap 启动页。	Web launch enabled · Play and private server links use the Rain Strap launch page.
+网页启动未接管 · 当前跟随系统关联的启动器。	Web launch is using the launcher associated in Windows.
+接管网页启动	Use for web launches
+已接管 Roblox 网页启动，原关联已备份。请把 RainStrap.exe 保留在当前位置。	Roblox web launches now use Rain Strap. The original association is backed up. Keep RainStrap.exe here.
+接管未完成：	Association failed: 
+恢复原启动关联	Restore original launcher
+恢复未完成：	Restore incomplete: 
+Rain Strap 启动页用于本地启动与网页 Play，游戏内加载画面仍由 Roblox 控制。若 Windows 仍打开其他启动器，请在默认应用中选择 Rain Strap。	Rain Strap handles local and web launches. Roblox controls the in-game loading screen. If Windows opens another launcher, select Rain Strap in Default apps.
+每次打开启动器及启动游戏前检查官方 LIVE 版本；发现新版自动下载。指定旧版在下次启动时也会升级。	Checks the official LIVE version on startup and before launching games. Updates download automatically. Older versions are also upgraded on the next launch.
+点击刷新获取官方 LIVE 版本。	Refresh to get the official LIVE version.
+最新版本 · 官方 LIVE（默认）	Latest · Official LIVE (default)
+下载指定旧版本	Choose an older version
+旧版必须单独选中；服务器可能拒绝旧版并提示 280，无法保证旧版仍能进入游戏。	Select older versions explicitly. Servers may reject them with error 280; joining games is not guaranteed.
+最近三个旧版本 · 单独选择	Three previous versions · Optional
+下载并使用所选版本	Download and use selected version
+请选择一个可用旧版本，或选择最新版本。	Choose an available older version or select the latest release.
+已安装并选用 	Installed and selected 
+。本地启动、画质及 FFlags 将使用此版本；接管网页启动后，网页 Play 也使用此版本。	. Local launches, graphics and FFlags use this version. Web Play does too when web launch is enabled.
+刷新版本	Refresh versions
+使用 Roblox 当前登录账号。资源包来自 Roblox 官方 CDN，校验后安装；缓存清理仅处理下载包。更改位置只管理 Rain Strap 下载的资源。	Uses the account signed in to Roblox. Packages come from the official CDN and are verified before installation. Cache cleaning removes downloads only. Location changes manage Rain Strap downloads only.
+获取官方 LIVE 版本与最近三个旧版…	Fetching official LIVE and the three previous releases…
+版本列表已更新。	Version list updated.
+已取消，原客户端保持可用；已校验下载包供重试复用。	Cancelled. Your existing client is kept. Verified packages can be reused on retry.
+操作未完成：	Operation incomplete: 
+资源模组	Resource mods
+连接与隐私	Connection & privacy
+浏览游戏、优选公开服务器，管理断线恢复与截图录像。	Browse games, choose public servers, and manage reconnect and capture.
+自动重连	Auto reconnect
+只响应断线日志（1 / 277）；优先重进监测到的服务器，缺少记录时使用启动目标。手动退出不会触发。最小化时继续监测，退出启动器后停止；多个客户端运行时跳过。	Responds to disconnect logs (1 / 277). Rejoins the detected server, or uses the launch target if unavailable. Manual exits are ignored. Monitoring continues while minimized and stops on exit. Skips when multiple clients run.
+查询未完成：	Search incomplete: 
+请先选择服务器。	Select a server first.
+Roblox 截图 / 录像	Roblox screenshots / recordings
+阻止 Roblox 默认图片和视频目录写入；已有媒体移到同位置的 Rain Strap Backup，关闭开关后恢复。此项不能阻止系统或第三方录屏。	Blocks writes to Roblox's default capture folders. Existing media is moved to Rain Strap Backup and restored when disabled. Does not block Windows or third-party capture tools.
+已阻止默认目录；现有媒体已保留。	Default capture folders blocked. Existing media is preserved.
+已解除目录阻止并恢复原媒体目录。	Capture folders unblocked and original media restored.
+未完成：	Incomplete: 
+重连监测：	Reconnect monitor: 
+配置档与白名单	Profiles & allowlist
+保存当前草稿	Save current draft
+配置档已保存。	Profile saved.
+载入配置档	Load profile
+配置档已载入添加区，应用后生效。	Profile loaded into the editor. Apply to activate it.
+白名单检测	Check allowlist
+全部匹配内置已核实子集。	All entries match the verified built-in subset.
+未核实 	Unverified: 
+ 项：	 entries: 
+清理未核实项	Remove unverified entries
+无需清理。	Nothing to clean.
+清理前-	Before-cleanup-
+已备份草稿，移除 	Draft backed up. Removed 
+ 个未核实项；点击应用后写入。	 unverified entries. Apply to write the changes.
+白名单采用官方接口快照，可在 Roblox FFlags 页在线更新；未核实不等于官方禁止。清理仅修改草稿并自动留档。	The allowlist uses an official API snapshot; update it on the Roblox FFlags page. Unverified does not mean prohibited. Cleanup changes only the draft and saves a backup.
+按 Player / Studio 管理多个资源包，支持下载、导入和恢复。	Manage resource packs for Player and Studio. Download, import or restore them.
+尚未应用资源。	No resources applied yet.
+目标客户端	Target client
+资源只应用到所选客户端	Resources apply to the selected client only
+导入 ZIP	Import ZIP
+资源包 ZIP|*.zip	Resource packs (*.zip)|*.zip
+资源包已导入，点击应用后生效。	Resource pack imported. Apply to activate it.
+启用 / 停用	Enable / Disable
+请选择模组。	Select a mod.
+装配选择已更新；点击应用后写入。	Selection updated. Apply to write the changes.
+打开模组目录	Open mods folder
+下载资源包	Download resource pack
+填写 HTTPS ZIP 直链。包内路径从 content/ 开始；仅接受图片、音频、字体、JSON 资源。	Enter a direct HTTPS ZIP URL. Paths must start with content/. Only images, audio, fonts and JSON resources are accepted.
+下载并添加	Download and add
+取消下载	Cancel download
+下载完成，已添加到 	Downloaded and added to 
+，点击应用后生效。	. Apply to activate it.
+自定义游戏资源	Custom game resources
+普通光标	Cursor
+PNG 图片|*.png	PNG images|*.png
+Shift Lock 光标	Shift Lock cursor
+死亡音效	Death sound
+OGG 音频|*.ogg	OGG audio|*.ogg
+游戏字体	Game font
+字体|*.ttf;*.otf	Fonts|*.ttf;*.otf
+Shift Lock 项修改锁定光标。字体覆盖本地字体族；游戏自行加载的资源可能不受影响。	Shift Lock changes the locked cursor. Fonts replace local families. Resources loaded by games may remain unchanged.
+应用到当前版本	Apply to current version
+应用未完成：	Apply incomplete: 
+恢复原始资源	Restore original resources
+先关闭 Player 与 Studio，再应用或恢复。网页启动同一客户端版本也会读取这些资源；Roblox 更新后需重新应用。	Close Player and Studio before applying or restoring. Web launches using this client also use these resources. Reapply after Roblox updates.
+已添加自定义资源，点击应用后生效。	Custom resources added. Apply to activate them.
+读取模组失败：	Could not read mods: 
+FFlag 编辑器	FFlag editor
+FFlag 设置	FFlag settings
+跟随 Roblox	Roblox default
+纹理质量	Texture quality
+抗锯齿	Anti-aliasing
+导出 JSON	Export JSON
+关闭 Rain Strap	Close Rain Strap
+接下来怎么做？	What would you like to do?
+最小化后音乐和崩溃守护会继续运行。直接退出会停止启动器的后台功能。	Music and crash recovery keep running when minimized. Exiting stops the launcher's background features.
+不再提示	Don't ask again
+最小化	Minimize
+隐藏到托盘	Hide to tray
+打开 Rain Strap	Open Rain Strap
+隐藏到托盘后音乐和崩溃守护会继续运行。点击托盘图标可恢复窗口，右键可直接退出。	Music and crash recovery keep running in the tray. Click the tray icon to restore; right-click to exit.
+无法显示托盘图标，请重试或选择直接退出：	Could not show the tray icon. Try again or choose Exit: 
+直接退出	Exit
+界面语言	Interface language
+中文	Chinese
+语言保存失败：	Could not save language: 
+每次询问	Ask every time
+关闭选项保存失败：	Could not save close preference: 
+关闭窗口时	When closing
+可在这里重新开启关闭提示。	Restore the close prompt here anytime.
+偏好文件无法读取，请先修复或移走原文件。	Cannot read preferences. Repair or move the original file first.
+关于启动器	About launcher
+版本 2.18.0 · by:Qyuki_QAQ	Version 2.18.0 · by:Qyuki_QAQ
+版本 V1.0 · by:Qyuki_QAQ	Version V1.0 · by:Qyuki_QAQ
+我的爱发电主页	My Afdian page
+RAIN / MUSIC · 游戏内播放器	RAIN / MUSIC · IN-GAME PLAYER
+在 Roblox 中按快捷键呼出游戏内播放器：跟随游戏窗口移动，超出游戏边界会裁切，游戏最小化或隐藏时一起隐藏。收起面板仍继续播放。	Press the shortcut in Roblox to show the in-game player. It moves with the game, clips at its edges and hides when the game is minimized or hidden. Audio continues after closing the panel.
+无法附加游戏内播放器，请确认 Roblox 与 Rain Strap 使用相同的运行权限后重试。	Cannot attach the in-game player. Run Roblox and Rain Strap with the same permissions and try again.
+本地 Roblox 启动、账号管理、画质设置与音乐播放器。	Local Roblox launches, account management, graphics settings and music playback.
+资料保存在程序旁的 RainStrapData 文件夹。Roblox 启动前会检查官方 LIVE 版本。	Your data lives in RainStrapData beside the app. The official LIVE version is checked before launching Roblox.
+打开配置文件夹	Open data folder
+‹  返回	‹  Back
+设置	Settings
+断线后自动重新连接当前目标	Reconnect to the current target after disconnecting
+阻止 Roblox 截图目录	Block Roblox screenshot folder
+阻止 Roblox 录像目录	Block Roblox recording folder
+深色	Dark
+默认配置	Default profile
+例如 Singapore 或 Tokyo	For example, Singapore or Tokyo
+增强功能尚未应用。	Additional features have not been applied.
+0 · 低纹理	0 · Low textures
+1 · 中低纹理	1 · Medium-low textures
+2 · 中高纹理	2 · Medium-high textures
+3 · 高纹理	3 · High textures
+1x · 较低开销	1x · Lower overhead
+2x · 均衡	2x · Balanced
+4x · 更平滑	4x · Smoother
+5 秒	5 seconds
+10 秒	10 seconds
+20 秒	20 seconds
+30 秒	30 seconds
+60 秒	60 seconds
+原生 DPI 渲染	Native DPI rendering
+窗口与显示	Window and display
+Alt+Enter 全屏	Alt+Enter fullscreen
+尝试独占全屏	Try exclusive fullscreen
+使用 Direct3D 11 时可尝试独占全屏，具体行为取决于系统和显卡驱动。	Try exclusive fullscreen with Direct3D 11. Behavior depends on Windows and the graphics driver.
+与画质性能页面同步，可改善 Windows 高缩放下的画面清晰度。	Syncs with Graphics and performance. Can improve clarity at higher Windows display scaling.
+自定义标志可以写入本地文件。是否生效由 Roblox 客户端决定。	Custom flags can be written to the local file. The Roblox client decides which flags take effect.
+开始游戏后最小化	Minimize after launching
+准备就绪	Ready
+偏好保存后用于小面板；画质需要单独应用。	Save preferences for quick launch. Apply graphics separately.
+开始游戏	Start game
+保存偏好	Save preferences
+应用画质	Apply graphics
+2 秒	2 seconds
+3 秒	3 seconds
+15 秒	15 seconds
+启用账号多开	Enable multiple accounts
+尚未启用 · 请先退出已有 Roblox，再打开开关。	Disabled · Close existing Roblox sessions before enabling.
+开始分批启动	Start launch queue
+取消队列	Cancel queue
+登录选定账号	Sign in selected accounts
+启动设置	Launch settings
+画质性能	Graphics
+账号多开器	Multiple accounts
+账号多开	Multiple accounts
+启动器已关闭	Launcher closed
+启动器正在关闭	Launcher is closing
+选好目标，回到小面板一键开始。	Choose a target, then launch from the compact panel.
+关闭所有 Roblox 窗口	Close all Roblox windows
+请先等待应用完成或取消账号队列。	Wait for the current operation or cancel the account queue first.
+将退出当前 Windows 会话中所有 Roblox 游戏，未保存的游戏进度可能丢失。是否继续？	This closes all Roblox games in your Windows session. Unsaved progress may be lost. Continue?
+关闭 Roblox	Close Roblox
+已停止崩溃守护，正在主动关闭游戏。	Crash recovery stopped. Closing games…
+关闭失败：	Could not close: 
+目标游戏	Target game
+支持数字 ID、官方游戏链接或 Roblox 深层链接。留空时打开 Roblox 首页。	Accepts a numeric ID, official game URL or Roblox deep link. Leave empty to open Roblox home.
+检测间隔	Refresh interval
+普通状态检测；崩溃守护独立运行	Status refresh; crash recovery runs separately
+画质与性能	Graphics & performance
+在画面细节和图形开销之间，找到舒服的平衡。	Balance visual detail and graphics overhead.
+节能	Power saver
+均衡	Balanced
+清晰	Quality
+已选择“	Selected “
+”，点击应用画质后生效。	”. Apply graphics to activate it.
+较低档位可减轻纹理负载	Lower levels reduce texture load
+MSAA · 平滑边缘	MSAA · Smooth edges
+更清晰，也可能增加 GPU 负载。	Sharper rendering may increase GPU usage.
+恢复这些选项的默认值	Reset these options
+已选回默认，点击应用后移除这些画质覆盖。	Defaults selected. Apply to remove these graphics overrides.
+应用前请关闭 Roblox。原配置会保留备份；更新后可重新应用。	Close Roblox before applying. The original configuration is backed up. Reapply after updates.
+左侧编写，右侧查看当前客户端已写入的配置。	Edit on the left and preview the installed configuration on the right.
+添加区	Editor
+编写或导入自定义 JSON，点击下方应用后写入。	Write or import custom JSON, then apply to save it to the client.
+校验	Validate
+JSON 有效，共 	Valid JSON. 
+ 项。官方可能忽略未列入白名单的标志。	 entries. Roblox may ignore flags outside its allowlist.
+导入 JSON	Import JSON
+JSON 文件|*.json	JSON files|*.json
+文件不得超过 1 MB。	Files must not exceed 1 MB.
+已导入编辑区，点击应用后生效。	Imported into the editor. Apply to activate it.
+导入失败：	Import failed: 
+FFlags 已导出。	FFlags exported.
+导出失败：	Export failed: 
+清空自定义项	Clear custom entries
+编辑区已清空，点击应用后撤销 Rain Strap 管理的自定义项。	Editor cleared. Apply to undo custom entries managed by Rain Strap.
+已装配区	Installed configuration
+尚未读取客户端配置。	Client configuration has not been read yet.
+刷新已装配	Refresh installed
+只读预览，可选中文字复制。编写和校验不会更改这里。	Read-only preview. Select text to copy. Editing and validation do not change it.
+支持字符串、数字、布尔值。先关闭 Roblox 再应用；网页启动同一客户端版本也读取此配置，更新版本后需重新应用。	Supports strings, numbers and booleans. Close Roblox before applying. Web launches of the same client use this configuration too. Reapply after updates.
+预览显示磁盘配置，不代表游戏已读取或采纳。FFlags 受官方白名单限制；纹理、抗锯齿和 DPI 与画质性能页面同步。	Preview shows disk configuration, not confirmation that the game uses it. FFlags follow Roblox's allowlist. Textures, anti-aliasing and DPI are synced with Graphics.
+Player 预览（应用目标含 Studio）· 	Player preview (target includes Studio) · 
+读取失败：	Read failed: 
+选择账号 · 已选 	Select accounts · 
+ 个    	 selected    
+收起 ▴	Collapse ▴
+展开 ▾	Expand ▾
+勾选雨中心账号，使用独立浏览器资料打开官方 Roblox 页面。	Select Rain Center accounts to open official Roblox pages in separate browser profiles.
+开启间隔	Launch interval
+按顺序打开选中账号的独立资料	Open selected browser profiles in order
+选择账号  ·  展开 ▾	Select accounts · Expand ▾
+为新的独立账号资料填写别名	Enter an alias for a new account profile
+添加账号	Add account
+刷新	Refresh
+重命名选中账号	Rename selected account
+移除选中资料	Remove selected profiles
+已移除账号别名，浏览器登录资料仍保留。	Account alias removed. Browser sign-in data is kept.
+当前目标	Current target
+开启选定账号	Open selected accounts
+先退出已有 Roblox，再启用多开服务。每个选中账号会使用独立 Edge/Chrome 资料打开官方页面；在各页面手动登录并点击 Play，游戏仍由本机 Roblox 客户端运行。	Close existing Roblox sessions before enabling multiple instances. Each account opens the official site in a separate Edge/Chrome profile. Sign in and click Play there. Games run in your local Roblox client.
+应用 FFlags	Apply FFlags
+偏好读取失败，原文件未修改：	Could not read preferences. Original file kept: 
+请等待资源处理完成。	Wait for resource processing to finish.
+游戏地址无效，请填写数字 ID、普通官方游戏链接或 Roblox 深层链接。	Invalid game address. Enter a numeric ID, official game URL or Roblox deep link.
+偏好已保存，回到小面板即可开始。	Preferences saved. Launch from the compact panel.
+保存失败：	Save failed: 
+正在应用，受保护的目录可能需要管理员授权。	Applying… Protected folders may require administrator permission.
+未应用：	Not applied: 
+多开服务已启用 · 可以开始分批启动。	Multiple instances enabled · Ready to launch accounts.
+多开服务已关闭，崩溃守护同步停止。	Multiple instances disabled. Crash recovery stopped too.
+多开服务已关闭。已打开的 Roblox 不会被关闭。	Multiple instances disabled. Existing Roblox windows remain open.
+请先勾选要开启的账号。	Select accounts to launch first.
+无法启动：	Unable to launch: 
+正在准备多开队列…	Preparing the account launch queue…
+已取消剩余账号队列，已打开的页面和游戏保持运行。	Remaining queue cancelled. Open pages and games keep running.
+账号页面开启失败：	Could not open account page: 
+已选 	Selected: 
+ 个账号 · 间隔 	 accounts · Interval: 
+ 秒 · 检测到 	 s · Detected: 
+检测到 	Detected: 
+ 个 Roblox 进程	 Roblox processes
+留空：打开各账号的官方 Roblox 首页，在页面选择游戏并点击 Play。	Empty target: open Roblox home for each account, choose a game and click Play.
+使用启动设置中的目标：	Using the launch target: 
+ 个账号资料 · 勾选后开启	 account profiles · Select to launch
+还没有账号，在上方输入别名并点击添加。	No accounts yet. Enter an alias above and click Add.
+使用该账号的独立浏览器资料打开 Roblox	Open Roblox using this account's browser profile
+已添加账号别名。点击“登录选定账号”在官方页面手动登录；别名不代表已验证的 Roblox 身份。	Account alias added. Click Sign in selected accounts to sign in on the official site. An alias does not verify Roblox identity.
+添加失败：	Could not add: 
+未检测到 Roblox，请先安装官方客户端。	Roblox not found. Install the official client first.
+Rain Strap 资源位置：	Rain Strap client location: 
+等待安装本地 Roblox	Waiting for Roblox installation
+本地客户端已就绪	Local client ready
+已准备好 · 使用保存的游戏目标	Ready · Using your saved game target
+客户端状态暂不可用	Client status is temporarily unavailable
+请先完成或取消服务器扫描。	Finish or cancel the server scan first.
+正在优选公开服务器…	Finding the best public server…
+没有有效候选，请稍后重试或关闭公开服务器优选。	No valid candidates. Try again later or disable public server selection.
+启动失败：	Launch failed: 
+背景参数无效。	Invalid background settings.
+外观参数超出允许范围。	Appearance settings are out of range.
+颜色需要 #RRGGBB 格式。	Colors must use #RRGGBB format.
+颜色格式无效。	Invalid color format.
+外观配置格式无效。	Invalid appearance configuration.
+外观方案名称需要 1～48 个有效字符。	Appearance preset names need 1–48 valid characters.
+外观方案文件过大。	Appearance preset file is too large.
+外观方案为空。	Appearance preset is empty.
+细调颜色与玻璃层次，让背景、视频和界面保持清晰。所有参数均可保存。	Fine-tune colors and glass layers for a clear interface over images or video. All settings can be saved.
+重置所有选项	Reset all options
+海盐渐变	Sea Salt
+暮色渐变	Twilight
+自定义	Custom
+主题与材质	Theme & material
+Acrylic · 冰蓝雾玻璃 / 深色 · 午夜蓝灰	Acrylic · Icy glass / Dark · Midnight blue
+导入字体…	Import font…
+启动器字体	Launcher font
+微软雅黑 UI · 默认	Microsoft YaHei UI · Default
+微软雅黑 · 简洁	Microsoft YaHei · Clean
+等线 · 轻盈	DengXian · Light
+宋体 · 书卷	SimSun · Serif
+新宋体 · 经典	NSimSun · Classic
+黑体 · 醒目	SimHei · Bold
+楷体 · 手写	KaiTi · Handwritten
+仿宋 · 文艺	FangSong · Literary
+Segoe UI · 现代	Segoe UI · Modern
+Consolas · 等宽	Consolas · Monospace
+精选 10 款文字字体；默认微软雅黑 UI。导入字体缺少中文时自动回退。	10 selected fonts. Microsoft YaHei UI is the default. Missing Chinese glyphs use a fallback font.
+斜向渐变	Diagonal
+水平渐变	Horizontal
+垂直渐变	Vertical
+渐变方向	Gradient direction
+预设与自定义配色均支持	Works with presets and custom colors
+后置板 / 起点	Backplate / Start
+后置板 / 终点	Backplate / End
+强调色	Accent color
+背景染色不透明度	Background tint opacity
+卡片不透明度	Card opacity
+向左更透明，向右更实。文字与按钮会按颜色自动选择明暗；透明度作用于玻璃背景和卡片。	Move left for more transparency, right for more opacity. Text and buttons adapt to the colors. Opacity affects glass and cards.
+底板与主题色	Backplate & theme colors
+外观工作台	Appearance studio
+在启动器右侧打开随行面板，实时调整底板、液态玻璃、卡片、按钮、文字与边框。	Open the attached panel on the right to adjust the backplate, liquid glass, cards, buttons, text and borders live.
+自定义主题…	Customize theme…
+图片 / 视频背景	Image / video background
+尚未选择背景，使用当前主题渐变。	No background selected. Using the theme gradient.
+选择图片	Choose image
+选择视频	Choose video
+移除背景	Remove background
+暂停 / 播放	Pause / Play
+本地 MP4（H.264）或 WMV 循环播放。文件复制到资料目录，默认静音；播放能力取决于 Windows 媒体组件。	Loops local H.264 MP4 or WMV files. Media is copied to your data folder and muted by default. Playback depends on Windows media components.
+音量	Volume
+播放速度	Playback speed
+覆盖	Cover
+适应	Fit
+拉伸	Stretch
+居中	Center
+对齐方式	Alignment
+覆盖会裁切边缘；适应保留完整画面	Cover crops the edges; Fit keeps the full frame
+水平翻转	Flip horizontally
+无	None
+黑白	Grayscale
+复古	Vintage
+冷调	Cool
+暖调	Warm
+图片 / 视频滤镜	Image / video filter
+仅处理背景，界面文字保持原色	Affects the background only
+亮度	Brightness
+对比度	Contrast
+饱和度	Saturation
+色调偏移	Hue shift
+背景不透明度	Background opacity
+背景缩放	Background scale
+水平位置	Horizontal position
+垂直位置	Vertical position
+背景模糊	Background blur
+暗化遮罩	Dimming overlay
+最小化时暂停视频	Pause video when minimized
+游戏运行时暂停视频	Pause video while gaming
+重置背景参数	Reset background settings
+背景属性 · 播放与画面	Background · Playback & visuals
+我的外观方案	My appearance presets
+我的玻璃主题	My glass theme
+保存方案	Save preset
+载入方案	Load preset
+方案保存当前主题、颜色、透明度、字体和背景参数；底部“保存偏好”用于下次启动自动恢复。	Presets save the current theme, colors, opacity, font and background. Use Save preferences below to restore them at startup.
+预览外观	Preview appearance
+调整滑杆实时预览，保存偏好后保留。默认不开启视频背景。	Adjust sliders for a live preview. Save preferences to keep it. Video backgrounds are off by default.
+字体文件|*.ttf;*.otf;*.ttc	Font files|*.ttf;*.otf;*.ttc
+字体已导入并预览；缺少的中文自动回退微软雅黑。保存偏好后下次恢复。	Font imported and previewed. Missing Chinese glyphs fall back to Microsoft YaHei. Save preferences to keep it.
+外观已重置：Rain Strap、微软雅黑 UI、默认参数及无背景。保存偏好后保留。	Appearance reset to Rain Strap, Microsoft YaHei UI, default settings and no background. Save preferences to keep it.
+视频（推荐 H.264 MP4）|*.mp4;*.wmv;*.m4v;*.avi	Video (H.264 MP4 recommended)|*.mp4;*.wmv;*.m4v;*.avi
+图片|*.png;*.jpg;*.jpeg	Images|*.png;*.jpg;*.jpeg
+视频不得超过 512 MB，建议使用 1080p 短片。	Video must not exceed 512 MB. Short 1080p clips are recommended.
+图片不得超过 16 MB。	Images must not exceed 16 MB.
+图片边长不得超过 8192。	Image dimensions must not exceed 8192 pixels.
+外观方案已保存，包含颜色、透明度与背景参数。	Appearance preset saved, including colors, opacity and background settings.
+方案已载入；保存偏好后下次启动自动恢复。	Preset loaded. Save preferences to restore it at startup.
+外观应用失败：	Could not apply appearance: 
+视频无法解码，已回退主题背景。请使用 H.264 MP4 或 WMV，并确认 Windows 媒体组件可用。	Video could not be decoded. Using the theme background. Try H.264 MP4 or WMV and check Windows media components.
+视频 · 	Video · 
+图片 · 	Image · 
+（不可用，已回退主题背景）	 (unavailable; using theme background)
+正在预览，保存偏好后下次启动恢复。	Live preview. Save preferences to restore it at startup.
+先选择视频背景，再切换播放状态。	Select a video background before changing playback.
+视频背景已暂停。	Video background paused.
+视频背景已继续播放。	Video background resumed.
+色相	Hue
+饱和	Saturation
+明度	Value
+请输入 #RRGGBB，例如 #81A7EF。	Enter #RRGGBB, for example #81A7EF.
+微软雅黑 UI · 默认	Microsoft YaHei UI · Default
+微软雅黑 · 简洁	Microsoft YaHei · Clean
+等线 · 轻盈	DengXian · Light
+宋体 · 书卷	SimSun · Bookish
+新宋体 · 经典	NSimSun · Classic
+黑体 · 醒目	SimHei · Bold
+楷体 · 手写	KaiTi · Handwritten
+仿宋 · 文艺	FangSong · Literary
+Segoe UI · 现代	Segoe UI · Modern
+Consolas · 等宽	Consolas · Monospace
+请选择 TTF、OTF 或 TTC 字体文件。	Choose a TTF, OTF or TTC font file.
+字体文件需要在 1 字节至 32 MB 之间。	Font files must be between 1 byte and 32 MB.
+这个文件没有可用于界面的文字字体；符号字体与损坏字体不支持。	No usable UI text font found. Symbol fonts and damaged files are not supported.
+ · 已导入	 · Imported
+平滑透明圆角模式：使用主题渐变玻璃底板，系统 Acrylic / Mica 暂不可用。	Smooth transparent corners: using the theme glass gradient. System Acrylic / Mica is unavailable in this mode.
+窗口显示后应用材质。	Material will be applied when the window is shown.
+当前系统不支持所选材质，已回退 Rain 渐变。	This system does not support the selected material. Using the Rain gradient.
+系统材质不可用，已回退 Rain 渐变。	System material is unavailable. Using the Rain gradient.
+Rain Strap · 外观工作台	Rain Strap · Appearance studio
+跟随 Rain Strap · 实时预览	Attached to Rain Strap · Live preview
+收起	Collapse
+独立设置各层颜色	Customize each layer
+液态玻璃染色	Liquid glass tint
+玻璃不透明度	Glass opacity
+前置板 / 卡片	Front layer / Cards
+普通按钮底色	Button background
+按钮不透明度	Button opacity
+输入框底色	Input background
+输入框不透明度	Input opacity
+玻璃与前置层	Glass & front layers
+主要文字	Primary text
+次要文字	Secondary text
+普通按钮文字	Button text
+强调按钮文字	Accent button text
+边框与分隔线	Borders & dividers
+边框不透明度	Border opacity
+文字与边框	Text & borders
+启用底板渐变	Enable backplate gradient
+系统玻璃模糊	System glass blur
+系统玻璃由 Windows 控制模糊强度；图片和视频背景可单独调节模糊。	Windows controls system glass blur strength. Adjust image and video blur separately.
+图片 / 视频模糊	Image / video blur
+控件圆角	Control corners
+渐变与质感	Gradient & texture
+我的客制主题	My custom theme
+我的方案	My presets
+调整后实时预览；点击保存后下次启动保留。	Changes preview live. Save to keep them for the next launch.
+保存当前外观	Save appearance
+恢复默认	Restore defaults
+已完成。实时预览与保存的方案可分别保留。	Done. Live preview and saved presets can be kept separately.
+桌面歌词设置超出范围。	Desktop lyric settings are out of range.
+桌面歌词与弹幕	Desktop lyrics & effects
+透明悬浮在游戏和桌面上，原文 / 翻译随播放进度同步。锁定后点击直接穿过歌词落到游戏。	Transparent lyrics over your desktop and games. Original and translated lyrics follow playback. Lock to let clicks pass through to the game.
+开启桌面歌词	Enable desktop lyrics
+解锁并调整位置	Unlock and reposition
+锁定 · 鼠标穿透	Lock · Click through
+重置歌词位置	Reset lyric position
+已锁定：不接收鼠标，游戏操作不会点到歌词。	Locked: mouse input passes through to the game.
+未锁定：拖动桌面歌词调整位置，完成后点击锁定。	Unlocked: drag the lyrics to reposition, then lock them.
+ Ctrl + Alt + L 可切换锁定。	 Press Ctrl + Alt + L to toggle lock.
+ 可随时回到此处解锁。	 Return here anytime to unlock.
+弹幕样式	Lyric style
+双行字幕	Two-line subtitles
+轻盈浮现	Soft fade
+纵向轮播	Vertical scroll
+横向弹幕	Horizontal scroll
+显示翻译（歌词中有翻译时）	Show translations when available
+逐字高亮（需要自带逐字时间）	Word highlighting (requires word timing)
+歌词颜色	Lyric color
+蜜桃粉	Peach
+冰蓝	Ice blue
+纯白	White
+跟随启动器主题	Follow launcher theme
+自定义歌词颜色	Custom lyric color
+字号	Font size
+文字透明度	Text opacity
+显示宽度	Display width
+动画刷新	Animation refresh
+省电 · 15 帧 / 秒（默认）	Power saver · 15 FPS (default)
+平衡 · 30 帧 / 秒	Balanced · 30 FPS
+与音乐播放器共用同一进程和时间轴。普通字幕只在切句时重绘；逐字与弹幕按所选帧率刷新，暂停、关闭及无歌词时停表。设置自动保存。	Shares the player's process and timeline. Basic subtitles redraw only on line changes. Word and scroll effects use the selected frame rate and stop when paused, closed or without lyrics. Settings save automatically.
+Rain Strap 桌面歌词	Rain Strap lyrics
+锁定	Lock
+Rain Strap · 拖动调整位置	Rain Strap · Drag to reposition
+播放一首有同步歌词的歌曲\n锁定后鼠标穿透 · Ctrl + Alt + L 切换锁定	Play a song with synced lyrics\nLock for click-through · Ctrl + Alt + L toggles lock
+锁定并穿透鼠标。可在启动器中解锁，或使用 Ctrl + Alt + L。	Lock and let clicks through. Unlock in the launcher or with Ctrl + Alt + L.
+登录 Cookie	Sign-in Cookie
+‹ 音乐源	‹ Music sources
+如何获取	How to get it
+手动导入自己的网页登录信息，让播放器向官方接口申请该账号可用的播放权限。会员、单曲购买和地区限制由平台判断。	Import your own web sign-in data to request playback through official APIs. Your music platform determines membership, purchases and regional access.
+已加密保存 · 尚未验证有效性	Saved encrypted · Not yet verified
+未导入 Cookie	No Cookie imported
+粘贴 Header String	Paste Header String
+输入默认隐藏；保存后立即清空。留空不会覆盖已存信息。只读取你主动粘贴的内容。	Input is hidden and cleared after saving. An empty field keeps stored data. Only content you paste is read.
+保存 Cookie	Save Cookie
+请先粘贴 Cookie，已保存的信息保持不变。	Paste a Cookie first. Stored sign-in data is unchanged.
+已使用 Windows 当前用户加密保存。下一次播放会使用此登录信息；是否有效以平台返回结果为准。	Saved with Windows user encryption. The next playback uses this sign-in. The platform determines whether it is valid.
+保存失败：请确认导出格式为 Header String，并检查本机存储权限。	Save failed. Export as Header String and check local storage permissions.
+清除登录	Clear sign-in
+本机已移除此平台的登录信息。已获取的音频可能继续播放；重新播放将按未登录状态请求。	This platform's local sign-in data was removed. Buffered audio may keep playing; future requests use signed-out access.
+无法移除登录文件，请检查本机存储权限。	Cannot remove the sign-in file. Check local storage permissions.
+网页登录 Cookie 可能过期，也可能无法用于部分歌曲或接口。播放失败时请先在官网确认账号和歌曲权限，再重新导入。	Web Cookies may expire or fail for some songs or APIs. If playback fails, check access on the official website, then import again.
+安全提示与免责声明	Security & disclaimer
+Rain Strap 的本机登录配置保存了你的音乐平台 Cookie，并使用 Windows 当前用户加密。Cookie 具有账号登录权限，请勿将 Cookie 或相关配置泄露给他人，否则可能导致账号被盗。请勿上传到群聊、网盘或日志反馈中。	Rain Strap stores your music platform Cookie locally using Windows user encryption. Cookies grant account access. Never share Cookies or related configuration files, including in chats, cloud drives or support logs.
+如账号被盗用或被封禁，Rain Strap 不承担任何责任。请务必保护好你的账号安全。仅使用本人账号，并遵守音乐平台的使用条款。	Rain Strap accepts no responsibility for stolen or banned accounts. Protect your account, use only your own account and follow your music platform's terms.
+如何获取 Cookie	How to get a Cookie
+‹ 返回登录 Cookie	‹ Back to sign-in Cookie
+1  安装 Cookie-Editor	1  Install Cookie-Editor
+点击下面的官网按钮，选择你正在使用的浏览器，在浏览器扩展商店中安装 Cookie-Editor。	Open the official site below, choose your browser and install Cookie-Editor from its extension store.
+Cookie-Editor 官网 / 安装插件	Cookie-Editor website / Install
+2  打开音乐官网并登录自己的账号	2  Open the music website and sign in
+官网	Official website
+会员歌曲需该账号本身具备会员或已购权限。导出前请确认网页上显示已登录，并能播放你想听的歌曲。	Membership songs require your account to have membership or purchase access. Before exporting, confirm you are signed in and can play the song on the website.
+3  点击扩展 → Export → Header String	3  Extension → Export → Header String
+停留在对应平台官方网页，点击浏览器工具栏的 Cookie-Editor 图标，再点击 Export（导出），选择 Header String。复制的是 name=value; name2=value2 这种格式，不要选 JSON 或 Netscape。	On the platform's official website, open Cookie-Editor from the browser toolbar, click Export and select Header String. Copy the name=value; name2=value2 format, not JSON or Netscape.
+4  回到 Rain Strap，选择对应平台并粘贴保存	4  Return to Rain Strap, choose the platform and save
+在“音乐源 → 登录 Cookie”中选择同一平台，粘贴到隐藏输入框并保存，再播放歌曲。Cookie 仅发送到对应平台的 HTTPS 官方接口，不发往自定义 API、封面或音频 CDN。	Choose the matching platform under Music sources → Sign-in Cookie, paste into the hidden field and save. Cookies go only to that platform's official HTTPS APIs, never to custom APIs or media CDNs.
+请保护好复制的登录信息，完成后建议清空系统剪贴板。遇到验证或过期，请在官网重新登录后再次导出。	Keep the copied sign-in data private and clear your clipboard afterward. If verification is required or it expires, sign in on the official site and export again.
+查看参考教程	View reference guide
+无法打开浏览器，请稍后重试。	Unable to open the browser. Try again later.
+快捷键尚未初始化。	Shortcut is not initialized yet.
+♪  音乐播放器	♪  Music player
+新歌单	New playlist
+音乐记忆或歌单设置超出范围。	Playback memory or playlist settings are out of range.
+歌单格式无效。	Invalid playlist format.
+歌单总计最多保存 2500 首歌曲。	Playlists can hold up to 2,500 songs in total.
+最多创建 30 个歌单。	You can create up to 30 playlists.
+歌单名称请输入 1–40 个字符。	Playlist names must contain 1–40 characters.
+已有同名歌单。	A playlist with this name already exists.
+超过歌单容量：单歌单 500 首，总计 2500 首。	Playlist capacity exceeded: 500 songs per playlist, 2,500 in total.
+我的歌单	My playlists
+歌单和播放队列保存在本机，重启后继续保留。	Playlists and the queue are saved locally and kept after restarting.
+歌单名称	Playlist name
+输入新歌单名称，或给当前歌单改名	Enter a new playlist name or rename the current one
+选择歌单后双击歌曲播放；收藏歌曲不会自动切换当前播放。	Select a playlist and double-click a song to play. Adding favorites does not interrupt playback.
+请先创建或选择一个歌单。	Create or select a playlist first.
+新建歌单	Create playlist
+重命名	Rename
+收藏当前歌曲	Save current song
+先选择或播放一首歌曲。	Select or play a song first.
+这首歌已经在歌单里。	This song is already in the playlist.
+已收藏到「	Saved to “
+保存当前队列	Save current queue
+已新增 	Added 
+ 首，原有歌曲保留。	 songs. Existing songs are kept.
+播放歌单	Play playlist
+歌单还是空的。	This playlist is empty.
+加入队列	Add to queue
+播放队列最多 500 首。	The queue can hold up to 500 songs.
+歌单已加入播放队列。	Playlist added to the queue.
+移除选中歌曲	Remove selected song
+先选中歌单中的一首歌曲。	Select a song in the playlist first.
+已从歌单移除，播放队列不受影响。	Removed from the playlist. The queue is unchanged.
+删除歌单	Delete playlist
+再次点击确认删除	Click again to confirm
+播放器设置	Player settings
+打开独立置顶面板	Open floating player
+在 Roblox 中用快捷键呼出 / 收起，只显示播放器；关闭面板仍继续播放。	Toggle the player with a shortcut while in Roblox. Closing the panel keeps music playing.
+启用游戏内播放器快捷键	Enable in-game player shortcut
+点击后直接按下新按键或组合键；Escape 取消	Click and press a key or combination; Escape cancels
+点击输入框后直接按新快捷键，支持 Ctrl / Alt / Shift 组合。	Click the field and press a new shortcut. Ctrl / Alt / Shift combinations are supported.
+已保存，下一次启动继续使用。	Saved for the next launch.
+恢复 Insert	Reset to Insert
+记住上次歌曲与播放进度	Remember song and playback position
+默认开启。重启后保留队列、歌单、音量、模式及上次进度，点击播放继续；不会突然自动发声。播放中每 10 秒保存一次进度，正常退出时立即保存。	Enabled by default. Keeps your queue, playlists, volume, mode and position after restarting. Press Play to resume. Progress saves every 10 seconds during playback and on normal exit.
+请选择 MP3、FLAC、WAV、M4A、AAC 或 WMA 音频。	Choose MP3, FLAC, WAV, M4A, AAC or WMA audio.
+本地音乐	Local music
+顺序	In order
+我喜欢	Favorites
+单曲循环	Repeat one
+随机	Shuffle
+音乐设置超出范围。	Music settings are out of range.
+音乐队列格式无效。	Invalid music queue format.
+本地音频路径无效。	Invalid local audio path.
+封面文件路径无效。	Invalid cover image path.
+歌曲专辑标识无效。	Invalid album ID.
+歌曲标识无效。	Invalid song ID.
+音乐队列文件过大。	Music queue file is too large.
+音乐设置为空。	Music settings are empty.
+音乐源请填写 HTTPS 接口地址，或本机 http://127.0.0.1:端口 地址，不带查询参数。	Enter an HTTPS API URL or local http://127.0.0.1:port address without query parameters.
+音频地址需要 HTTP / HTTPS 直链。	Audio URLs must be direct HTTP / HTTPS links.
+待获取歌曲 · 	Song pending · 
+网络音频	Online audio
+请粘贴完整单曲链接：网易云 id、QQ songmid、酷狗 hash，或音频直链。短分享链接请先在浏览器中打开并复制完整地址。	Paste a full song URL with a NetEase ID, QQ songmid, KuGou hash, or a direct audio URL. For short links, open them in a browser and copy the full address.
+Audius 免费曲库	Audius free library
+网易云音乐	NetEase Cloud Music
+QQ 音乐	QQ Music
+酷狗音乐	KuGou Music
+歌词文件过大。	Lyric file is too large.
+歌词行数过多。	Too many lyric lines.
+歌词文件上限为 1 MB。	Lyric files must not exceed 1 MB.
+ 首	 songs
+播放器快捷键无效。	Invalid player shortcut.
+快捷键已关闭，仍可点击按钮打开独立面板。	Shortcut disabled. You can still open the floating player using its button.
+快捷键被其他程序占用，请换一个按键或组合键。	This shortcut is in use. Choose another key or combination.
+已保存：	Saved: 
+，Roblox 或 Rain Strap 在前台时呼出 / 收起。	 to toggle while Roblox or Rain Strap is in the foreground.
+Rain Strap · 音乐播放器	Rain Strap · Music player
+收起播放器（继续播放）	Hide player (keep playing)
+音乐设置未载入：	Music settings not loaded: 
+ 原文件已保留，本次不会覆盖。	 The original file is kept and will not be overwritten.
+音乐播放器	Music player
+＋ 导入	＋ Import
+音乐库	Library
+歌单	Playlists
+音乐源	Music sources
+让音乐陪你等一场雨	Music for a rainy moment
+导入歌曲，或在音乐库寻找喜欢的声音	Import songs or discover something in your library
+播放进度	Playback position
+0 首	0 songs
+上一首	Previous song
+播放 / 暂停	Play / Pause
+下一首	Next song
+歌词	Lyrics
+列表	Queue
+音量 	Volume 
+本地播放 · 同步歌词 · 多平台音乐源	Local playback · Synced lyrics · Multiple music sources
+RAIN / MUSIC · 置顶播放器	RAIN / MUSIC · Floating player
+正在寻找这一首的歌词…	Finding lyrics for this song…
+把喜欢的声音\n留在这场雨里	Keep your favorite sounds\nwith you in the rain
+暂时没有同步歌词	No synced lyrics yet
+选择音乐，开始你的片刻放松	Choose some music and take a moment
+可在音乐库导入 LRC 歌词	Import LRC lyrics from the library
+前奏 · 等待歌词	Intro · Waiting for lyrics
+音乐设置未保存：	Music settings not saved: 
+队列最多保存 500 首，请先移除部分歌曲。	The queue holds up to 500 songs. Remove some first.
+音频文件|*.mp3;*.flac;*.wav;*.m4a;*.aac;*.wma	Audio files|*.mp3;*.flac;*.wav;*.m4a;*.aac;*.wma
+导入本地音乐（自动寻找同名 LRC 和封面）	Import local music (finds matching lyrics and covers)
+已导入 	Imported 
+ 首，点击播放或在列表双击歌曲。解码能力取决于 Windows 媒体组件。	 songs. Press Play or double-click a song. Decoding depends on Windows media components.
+播放队列	Play queue
+双击播放 · 队列保存在本机 · 不自动开始播放	Double-click to play · Saved locally · No autoplay
+导入歌曲	Import songs
+移除选中	Remove selected
+导入歌词	Import lyrics
+导入封面	Import cover
+歌词偏移 	Lyric offset 
+发现你的音乐	Discover your music
+歌曲名或歌手名	Song or artist name
+选择平台并搜索歌曲。可在“音乐源 → 登录 Cookie”导入自己的网页登录信息，播放权限以平台账号为准。	Choose a platform and search. Import your web sign-in under Music sources → Sign-in Cookie. Playback access depends on your platform account.
+已选择	Selected: 
+。会员歌曲需要该平台账号拥有对应权限；Cookie 过期后请重新导入。	. Membership songs require access on that platform. Import a new Cookie when it expires.
+搜索歌曲	Search songs
+搜索中…	Searching…
+找到 	Found 
+；暂无结果，请检查音乐源。	; no results. Check your music source.
+ · 双击加入队列并播放	 · Double-click to add and play
+搜索超时，请检查网络或音乐源。	Search timed out. Check your connection or music source.
+完整单曲分享链接 / 音频直链	Full song sharing URL / Direct audio URL
+链接加入队列	Add URL to queue
+已加入队列，点击下方播放或前往列表。	Added to queue. Press Play or open the queue.
+官方页面	Official page
+先选择歌曲，再打开它的官方页面。	Select a song before opening its official page.
+本地音频没有平台官方页面。	Local audio has no official platform page.
+无法打开官方页面：	Cannot open official page: 
+连接音乐源	Connect music sources
+网易云 · QQ · 酷狗。登录 Cookie 由你手动导入，只用于对应平台官方接口；账号原有会员权限由平台判断。	NetEase · QQ · KuGou. Sign-in Cookies are imported manually and used only with matching official APIs. The platform determines your membership access.
+高级接口（可选，留空使用官方接口）	Custom APIs (optional; leave empty for official APIs)
+酷狗 · KuGouMusicApi	KuGou · KuGouMusicApi
+可选兼容 API 根地址。导入的 Cookie 不会发送到该服务。	Optional compatible API base URL. Imported Cookies are not sent to this service.
+网易云 · NeteaseCloudMusicApiEnhanced	NetEase · NeteaseCloudMusicApiEnhanced
+QQ 音乐 · Yakult QQ Music API	QQ Music · Yakult QQ Music API
+填写 HTTPS 地址或本机 http://127.0.0.1:端口	Enter an HTTPS URL or local http://127.0.0.1:port
+保存音乐源	Save sources
+音乐源已保存。可返回音乐库搜索歌曲。	Music sources saved. Return to the library to search.
+原设置文件异常，接口仅在本次运行有效。	The original settings file has an error. API settings apply to this session only.
+填写高级接口后，搜索词和歌曲 ID 会发送到该服务。已导入 Cookie 的歌曲播放仍直连平台官方接口，不向高级接口发送 Cookie。	Custom APIs receive search terms and song IDs. Playback with an imported Cookie connects directly to official APIs and never sends the Cookie to custom APIs.
+请先播放一首歌曲，再导入对应歌词。	Play a song before importing its lyrics.
+同步歌词|*.lrc;*.ttml;*.yrc;*.vtt|所有文件|*.*	Synced lyrics|*.lrc;*.ttml;*.yrc;*.vtt|All files|*.*
+选择同步歌词（支持逐字 LRC / TTML / YRC）	Choose synced lyrics (word-timed LRC / TTML / YRC supported)
+歌词中没有可识别的时间标签。	No recognizable timestamps found in the lyrics.
+同步歌词已载入，点击歌词可跳转；逐字效果需要歌词自带时间标签。	Synced lyrics loaded. Click a line to seek. Word effects require word timestamps.
+请先播放一首歌曲，再导入封面。	Play a song before importing a cover.
+封面图片|*.jpg;*.jpeg;*.png	Cover images|*.jpg;*.jpeg;*.png
+选择歌曲封面（最大 5 MB）	Choose a song cover (up to 5 MB)
+封面图片上限为 5 MB。	Cover images must not exceed 5 MB.
+添加 FFlag	Add FFlag
+编辑 FFlag	Edit FFlag
+＋ 添加单个	＋ Add one
+</> 导入 JSON	</> Import JSON
+名称	Name
+值 / 类型	Value / Type
+字符串	String
+布尔	Boolean
+数字	Number
+Base64 编码的 JSON	Base64-encoded JSON
+从文件导入…	Import from file…
+JSON 或文本|*.json;*.txt|所有文件|*.*	JSON or text|*.json;*.txt|All files|*.*
+导入会合并到草稿；同名标志使用导入值。	Imports merge into the draft. Imported values replace flags with matching names.
+确定	OK
+未保存：	Not saved: 
+支持字符串、布尔或数字；确定后仍需点击应用 FFlags。	Supports strings, booleans and numbers. Click Apply FFlags afterward to activate changes.
+文件过大，JSON 上限为 1 MB。	File too large. JSON is limited to 1 MB.
+这些是 NVIDIA 驱动配置，不是 Roblox FFlags。仅应用你修改过的项，目标跟随 Roblox 页的 Player / Studio 选择，不修改全局驱动配置。	These are NVIDIA driver settings. Only edited entries are applied to the Player / Studio target selected on the Roblox page. Global driver settings are not changed.
+打开 NVIDIA Profile Inspector…	Open NVIDIA Profile Inspector…
+选择已下载的 NVIDIA Profile Inspector	Select your NVIDIA Profile Inspector executable
+获取高级编辑器	Get advanced editor
+点击检测驱动读取可用状态；此页不会在启动时加载 NVAPI。	Click Detect driver to check availability. This page does not load NVAPI at startup.
+检测驱动	Detect driver
+读取当前驱动值	Read driver values
+读取 	Read 
+ 项当前值；读取不会加入待应用更改。	 current values. Reading does not stage changes.
+应用更改	Apply changes
+恢复 Rain Strap 的驱动修改	Restore driver changes
+仅在游戏及驱动支持时生效。	Requires game and driver support.
+不修改	Unchanged
+开启	On
+驱动级抗锯齿覆盖。	Driver-level anti-aliasing override.
+前台帧率上限	Foreground FPS limit
+0 为不限制，最大 1000 FPS。	0 means unlimited. Maximum: 1,000 FPS.
+后台帧率上限	Background FPS limit
+窗口在后台时的驱动帧率上限。	Driver FPS limit while the window is in the background.
+纹理 LOD 偏移	Texture LOD bias
+驱动原始值 -32～120；实际支持取决于渲染器。	Raw driver value: -32 to 120. Support depends on the renderer.
+游戏详情	Game details
+CPL 低延迟模式	CPL low latency mode
+控制 CPU 提前排队的帧。	Controls frames queued ahead by the CPU.
+FRL 低延迟模式	FRL low latency mode
+帧率限制器的低延迟控制。	Low latency controls for the frame limiter.
+低延迟模式	Low latency mode
+仅对支持的显卡、主板与游戏生效。	Requires compatible graphics hardware, motherboard and game.
+DLSS Super Resolution 覆盖	DLSS Super Resolution override
+无法为未集成 DLSS 的游戏添加 DLSS。	Cannot add DLSS to games without DLSS integration.
+DLSS Frame Generation 覆盖	DLSS Frame Generation override
+需要游戏本身集成帧生成，不能强行启用。	Requires built-in frame generation support in the game.
+性能监视叠加层	Performance overlay
+驱动支持时显示性能信息。	Shows performance data when supported by the driver.
+FPS 图	FPS graph
+Present 图	Present graph
+全部	All
+SILK 平滑度	SILK smoothness
+实验驱动覆盖，可能增加延迟。	Experimental driver override. May increase latency.
+抗锯齿 Gamma 校正	Anti-aliasing gamma correction
+驱动支持时启用抗锯齿 Gamma 校正。	Enables anti-aliasing gamma correction when supported.
+硬件和驱动覆盖 · 高级编辑器	Hardware & driver overrides · Advanced editor
+清空待应用更改	Clear staged changes
+待应用列表已清空；此前驱动修改可用恢复按钮撤销。	Staged changes cleared. Use Restore to undo earlier driver changes.
+待应用 	Staged: 
+ 项驱动更改。	 driver changes.
+输入后按提交；留空表示不修改	Enter and submit; leave empty to keep unchanged
+提交数值	Submit value
+数值范围：	Value range: 
+独立资源代理 · 仅在你主动启动后运行。首次启用需要信任本机证书及管理员 hosts 路由，关闭或启动器退出后恢复路由。不会注入游戏，也不会记录登录 Cookie。	A local resource proxy that runs only when you start it. First use requires trusting a local certificate and administrator access to hosts routing. Routing is restored on stop or launcher exit. No game injection or Cookie logging.
+启用过滤选项；保存开关不会自动开启代理。	Enable filter options. Saving the switch does not start the proxy.
+移除所有纹理	Remove all textures
+过滤 assetType 63 纹理包请求。	Filters assetType 63 texture pack requests.
+移除所有贴花	Remove all decals
+过滤 assetType 13 贴花请求。	Filters assetType 13 decal requests.
+移除所有图像	Remove all images
+图像也用于界面、纹理和贴花，开启后可能缺图。	Images are used by interfaces, textures and decals. Enabling this may leave missing images.
+移除所有动画	Remove all animations
+部分游戏依赖动画事件，开启后可能无法正常游玩。	Some games rely on animation events and may stop working correctly.
+移除所有网格	Remove all meshes
+过滤 Mesh / MeshPart 下载，部分物体会不可见。	Filters Mesh / MeshPart downloads. Some objects will be invisible.
+状态伪装 · 实验	Status override · Experimental
+转换本机心跳上报；其他设备的在线状态不受控制，服务器可能忽略。	Transforms local heartbeat reports. Other devices are unaffected and servers may ignore it.
+预加载资源	Preload resources
+缓存本机经过代理的资源，后续通过本机缓存提供。	Caches resources passing through the local proxy for later reuse.
+预加载缓存上限	Preload cache limit
+仅限制磁盘缓存，按最近使用时间回收。	Limits disk cache only. Least recently used files are reclaimed.
+预加载头像	Preload avatars
+预取下方公开用户 ID 的可公开头像资源；不读取登录凭据。	Prefetches public avatar resources for the user IDs below. Does not read credentials.
+Roblox 数字用户 ID，可留空	Numeric Roblox user ID; optional
+头像账号 ID	Avatar user ID
+留空时跳过头像预取。	Leave empty to skip avatar prefetching.
+预加载最近的游戏	Preload recent game
+代理启动时预读最近学习到的游戏资源缓存。	Warms the most recently learned game cache when the proxy starts.
+预加载	Preload
+代理未运行。修改选项后需停止并重新启动代理。已有客户端不会在开发测试中被关闭。	Proxy is stopped. Restart it after changing options. Existing clients are not closed by development checks.
+启动资源代理	Start resource proxy
+请先开启 Asset Warp 开关。	Enable Asset Warp first.
+请先手动退出 Roblox，再启动代理；之后可从本地或网页启动游戏。	Close Roblox manually before starting the proxy. You can then launch locally or from the web.
+资源代理将为 assetdelivery.roblox.com（状态伪装开启时还包括 apis.roblox.com）安装本机受信证书并临时修改 hosts。需要管理员授权。\n\n关闭代理会恢复路由；证书可用移除按钮删除。确认启用？	The proxy installs a trusted local certificate for assetdelivery.roblox.com (also apis.roblox.com with status override) and temporarily changes hosts. Administrator permission is required.\n\nStopping the proxy restores routing. Use Remove certificate to delete the certificate. Enable it?
+代理已启动。过滤与缓存仅对经过该代理的新请求生效。	Proxy started. Filtering and caching affect new requests passing through it only.
+未启动：	Not started: 
+停止并恢复路由	Stop and restore routing
+移除代理证书	Remove proxy certificate
+请先停止资源代理。	Stop the resource proxy first.
+已移除 Rain Strap 资源代理证书。	Rain Strap resource proxy certificate removed.
+修复残留路由	Repair leftover routing
+未恢复：	Not restored: 
+清理预加载缓存	Clear preload cache
+请先停止代理再清理缓存。	Stop the proxy before clearing its cache.
+Rain Strap 预加载缓存已清理。	Rain Strap preload cache cleared.
+允许	Allow
+逐项管理标志，双击条目编辑；预设可在 FFlag 设置中调整。	Manage flags individually. Double-click to edit. Adjust presets in FFlag settings.
+逐项管理标志	Manage individual flags
+搜索设置	Search settings
+搜索标志名称、值或设置项目	Search flag names, values or settings
+Roblox、NVIDIA 与资源代理分区设置。	Separate settings for Roblox, NVIDIA and the resource proxy.
+预设已更新到草稿，点击应用 FFlags 后写入。	Presets updated in the draft. Click Apply FFlags to write them.
+画质草稿未同步：	Graphics draft not synced: 
+允许 Rain Strap 管理 FFlags	Let Rain Strap manage FFlags
+配置管理	Configuration management
+关闭后不写入 FFlags；不会自动撤销此前已应用的配置。	Disabling stops FFlag writes. Previously applied settings are not automatically undone.
+两者	Both
+应用目标	Apply target
+Player 与 Studio 分别保留原配置备份。	Player and Studio keep separate backups of their original settings.
+重置全部预设	Reset all presets
+清空 FFlags 草稿并恢复画质选项默认值？已写入的设置需要再次应用才能撤销。	Clear the FFlags draft and reset graphics options? Apply again to undo settings already written to disk.
+更新官方白名单	Update official allowlist
+未更新，保留最近白名单：	Update failed. Keeping the last allowlist: 
+官方允许的本地 FFlags	Officially allowed local FFlags
+默认摆动	Default sway
+不摆动	No sway
+轻微	Subtle
+中等	Medium
+较强	Strong
+很强	Very strong
+草摆动系数	Grass sway strength
+调整草的摆动幅度。	Adjusts grass sway amplitude.
+网格细节覆盖	Override mesh detail
+网格细节	Mesh detail
+1～3 级 CSG LOD，独立于贴图质量。	CSG LOD levels 1–3, independent of texture quality.
+渲染器	Renderer
+驱动或当前客户端不支持的后端可能被忽略。	Backends unsupported by the driver or client may be ignored.
+最低	Lowest
+低	Low
+中	Medium
+高	High
+与画质性能页面同步。	Synced with the Graphics page.
+灰色天空	Gray sky
+天空	Sky
+调试灰色天空覆盖。	Debug gray sky override.
+留空恢复默认，输入 0～100000 后按回车	Leave empty for default; enter 0–100000 and press Enter
+草距离请输入 0～100000 的整数，或留空恢复默认。	Enter a grass distance from 0 to 100000, or leave empty for default.
+草最小距离	Grass minimum distance
+草最大距离	Grass maximum distance
+留空恢复默认，回车提交到草稿。	Leave empty for default. Press Enter to stage the value.
+渲染和质量	Rendering & quality
+均衡 · 推荐	Balanced · Recommended
+低负载	Low load
+高画质	High quality
+应用配置到草稿	Apply preset to draft
+高级资源替换…	Advanced resource replacement…
+参考项目与许可	References & licenses
+FFlags 布局、预设映射与 NVAPI 接口参考 Voidstrap v1.1.3.7。\nhttps://github.com/KloBraticc/Voidstrap\n\n	FFlags layout, preset mappings and NVAPI interface reference Voidstrap v1.1.3.7.\nhttps://github.com/KloBraticc/Voidstrap\n\n
+Rain Strap · 开源许可	Rain Strap · Open-source licenses
+粒子、studs、地形和水纹理可通过资源模组 ZIP 替换。未知标志可在编辑器中添加；未获允许的本地标志可能被 Roblox 忽略。	Replace particles, studs, terrain and water textures using resource mod ZIPs. Add other flags in the editor. Roblox may ignore local flags outside its allowlist.
+草稿尚未解析：	Draft not parsed yet: 
+＋ 添加新的	＋ Add new
+删除所选	Delete selected
+全部删除	Delete all
+清空全部自定义 FFlags 草稿？可以从本次会话历史撤销。	Clear all custom FFlags from the draft? You can undo this from the session history.
+配置文件	Profiles
+隐藏预设 Flags	Hide preset flags
+展示预设 Flags	Show preset flags
+搜索名称、值或标签	Search names, values or tags
+0 项	0 entries
+复制所选标志	Copy selected flags
+已复制所选标志 JSON。	Selected flags copied as JSON.
+标签	Tag
+值	Value
+⚑\n还没有标志\n点击“添加新的”，或前往 FFlag 设置选择预设。	⚑\nNo flags yet\nClick Add new or choose presets in FFlag settings.
+查找	Find
+编辑所选	Edit selected
+请先选择一项标志。	Select a flag first.
+撤销上一步草稿	Undo last draft change
+FFlag 历史 · 本次会话	FFlag history · This session
+配置文件 / JSON / 已装配预览	Profiles / JSON / Installed preview
+草稿已更新，点击应用 FFlags 后写入客户端。	Draft updated. Click Apply FFlags to write it to the client.
+显示 	Showing 
+ 项	 entries
+ 项 · JSON 	 entries · JSON 
+ 字节	 bytes
+没有匹配项\n试试其他关键词，或展示预设 Flags。	No matches\nTry another keyword or show preset flags.
+草稿 	Draft 
+JSON 尚未解析：	JSON not parsed yet: 
+请先勾选账号。	Select an account first.
+重命名需勾选一个账号，并在上方填写 1～40 字符的新别名。	Select one account and enter a new alias of 1–40 characters above.
+账号配置格式无效，原文件未修改。	Invalid account configuration. The original file is unchanged.
+账号记录格式无效。	Invalid account record.
+已存在同名账号。	An account with this alias already exists.
+账号列表已变化，请刷新后重试。	The account list changed. Refresh and try again.
+内存优化	Memory optimization
+清理 Windows 的进程工作集、文件缓存和待机缓存，需要管理员授权。	Clean Windows working sets, file cache, and standby cache. Administrator permission is required.
+清理整机运存	Clean system memory
+等待管理员授权并清理整机运存…	Waiting for administrator permission to clean system memory…
+清理未完成：	Cleanup incomplete: 
+打开内存管理	Open memory manager
+等待识别 · 进入游戏后自动读取	Waiting for identification · Read automatically after joining
+客户端内存管理	Client memory manager
+返回设置	Back to settings
+正在检测客户端…	Detecting clients…
+刷新客户端	Refresh clients
+暂无可管理的客户端\n\n先启动 Roblox，再刷新列表。权限不足或无法读取的进程不会出现在列表中。	No manageable clients\n\nStart Roblox, then refresh. Processes without sufficient access or readable data are not listed.
+未关联账号	No account linked
+等待自动识别	Waiting for automatic identification
+手动关联 · 自动识别不可用时使用	Manual link · Use if automatic identification is unavailable
+用户名或用户 ID	Username or user ID
+关联	Link
+手动关联是备注，不验证实际登录身份；自动识别不会覆盖手动备注。	Manual links are notes, not verified sign-ins. Automatic identification does not replace manual notes.
+恢复自动识别	Restore auto identification
+等待重新识别…	Waiting for identification…
+常驻物理内存上限	Resident memory limit
+尚未开启限制	No limit enabled
+应用限制	Apply limit
+解除限制	Remove limit
+清理此客户端	Clean this client
+上限不包含显存或全部分配量；过低可能增加换页卡顿。返回设置后继续保持限制，正常退出启动器时恢复原策略。	The limit excludes VRAM and total allocations. Very low values can increase paging stutters. Limits remain active after returning to Settings. Normal launcher exit restores the original policy.
+选择一个客户端，拖动滑杆或输入 MB，再点击应用。	Select a client, drag the slider or enter MB, then apply.
+ 个客户端 · 系统可用 	 clients · System available: 
+刷新失败：	Refresh failed: 
+客户端 	Client 
+ 个客户端	 clients
+用户 ID 	User ID 
+等待识别账号	Waiting to identify account
+自动识别 · 此 PID 游戏日志 · 用户 ID 	Automatic · This PID's game log · User ID 
+手动关联 · 未验证实际登录身份	Manual link · Sign-in identity not verified
+ · 常驻物理内存 	 · Resident memory: 
+ MB\n私有分配 	 MB\nPrivate allocation: 
+已应用：	Applied: 
+ MB 常驻上限	 MB resident limit
+Rain Strap 限制未开启	Rain Strap limit is off
+正在读取 Roblox 公开账号资料…	Reading public Roblox account information…
+已关联公开资料至 PID 	Public profile linked to PID 
+，头像暂不可用。	; avatar temporarily unavailable.
+关联失败：	Link failed: 
+自动识别	Automatic
+手动关联	Manual link
+已识别 ID 	Identified ID 
+ · 资料暂不可用，稍后重试	 · Profile temporarily unavailable; retrying later
+自动识别暂不可用 · 可手动关联	Automatic identification unavailable · Link manually
+崩溃自重启	Crash recovery
+勾选多开器中的账号，填写同一个私服链接。先正常进入游戏，再开始守护；确认该账号的 PID 退出后重新加入。	Select accounts from the account manager and enter a private server link. Join the game normally, then start monitoring. The account rejoins after its PID exits.
+选择守护账号	Select monitored accounts
+私服链接	Private server link
+1 次	1 attempt
+2 次	2 attempts
+3 次	3 attempts
+5 次	5 attempts
+退出后等待	Delay after exit
+最小化后仍继续守护	Monitoring continues when minimized
+连续重启上限	Consecutive restart limit
+稳定运行 5 分钟后重新计数	Resets after 5 minutes of stable play
+开始守护	Start monitoring
+停止守护	Stop monitoring
+刷新账号	Refresh accounts
+已停止守护，现有游戏保持运行。	Monitoring stopped. Existing games keep running.
+尚未启用 · 复用账号多开器的独立登录资料。	Disabled · Uses the account manager's browser profiles.
+首次使用请关闭所选账号的独立浏览器窗口后开始守护，按网页提示完成登录及允许打开 Roblox。不会读取或保存密码、Cookie。手动退出游戏也会触发；主动关闭前请停止守护。退出启动器后停止，重开后需再次开始守护。	For first use, close the selected account's browser window before starting monitoring, then sign in and allow Roblox to open. Passwords and Cookies are not read or saved. Manual game exits also trigger recovery; stop monitoring first. Monitoring stops on launcher exit and must be restarted next time.
+守护账号已移除，请重新选择。	A monitored account was removed. Select accounts again.
+暂无账号，请先在账号多开器中添加并登录。	No accounts yet. Add and sign in to accounts in the account manager first.
+选择守护账号 · 已选 	Monitored accounts · Selected: 
+ 个	 accounts
+请至少勾选一个账号。	Select at least one account.
+多账号守护需要先在账号多开器启用多开，再分别进入游戏。	Enable multiple instances in the account manager, then join a game on each account before monitoring several accounts.
+正在确认账号：	Confirming account: 
+ · 请在独立页面完成登录	 · Complete sign-in in its browser window
+所选资料中有重复登录的 Roblox 账号，请只勾选一份。	The same Roblox account is signed in to multiple selected profiles. Select only one.
+未开启守护：	Monitoring not started: 
+账号网页或本地接口暂不可用，请完成登录或更新浏览器后重试。	The account page or local interface is unavailable. Complete sign-in or update your browser, then retry.
+账号资料已移除 · 已停止守护	Account profile removed · Monitoring stopped
+暂时无法读取进程或账号日志 · 保留守护并稍后重试	Unable to read process or account logs · Monitoring kept; retrying later
+公开服务器优选	Public server selection
+小面板启动普通游戏前自动优选	Select a server before quick-launching public games
+游戏 ID 或普通游戏链接	Game ID or public game URL
+扫描服务器	Scan servers
+加入所选服务器	Join selected server
+尚未扫描 · 私服和固定实例保持原目标。	Not scanned · Private servers and fixed instances keep their target.
+取消扫描	Cancel scan
+正在读取官方公开服务器列表…	Reading the official public server list…
+扫描范围内没有可加入的公开服务器。	No joinable public servers found in this scan.
+ 个候选 · 空位较多的排在前面。	 candidates · Sorted by most open slots.
+已取消扫描。	Scan cancelled.
+无法查询官方服务器，请稍后重试。	Cannot query official servers. Try again later.
+音量调节	Volume control
+Roblox 总音量	Roblox volume
+Windows 音量合成器 · 所有 Roblox 游戏窗口	Windows volume mixer · All Roblox game windows
+自动连接 Windows 音量合成器；同步调节多开客户端，新窗口也会跟随。	Connects to the Windows volume mixer. Changes apply to all Roblox clients, including new windows.
+已连接 	Connected to 
+ 个 Roblox 音频会话	 Roblox audio sessions
+ · 音量不一致，拖动即可统一。	 · Volumes differ. Drag to sync them.
+ · 新客户端自动跟随。	 · New clients follow automatically.
+暂时无法连接 Windows 音量合成器，将自动重试。	Windows volume mixer unavailable. Retrying automatically.
+等待 Roblox 音频 · 新客户端发出声音后自动应用。	Waiting for Roblox audio · Applies when a new client produces sound.
+使用 Windows 应用音量，不改变系统总音量和音乐播放器音量。	Uses Windows app volume. System master and music player volumes are unchanged.
+音量已调整，但偏好未保存：	Volume adjusted, but preference not saved: 
+未找到 Edge 或 Chrome，请先安装其中一个浏览器。	Edge or Chrome was not found. Install either browser first.
+独立账号页面未创建进程。	The account page did not create a process.
+选定账号请使用游戏 ID 或官方游戏网页链接；含服务器/访问码的原生链接不能直接转换为网页。	Use a game ID or official game URL for selected accounts. Native links with server or access codes cannot be converted directly to web links.
+独立浏览器中的登录账号已改变，请重新绑定守护。	The signed-in account changed in this browser profile. Set up monitoring again.
+账号身份发生变化，已阻止启动。	Account identity changed. Launch blocked.
+官方网页启动器尚未就绪，请在此账号页面完成登录并允许打开 Roblox。	The official web launcher is not ready. Sign in on this account page and allow Roblox to open.
+私服启动参数无效。	Invalid private server launch parameters.
+未能确认该账号的登录身份，请先在独立账号网页完成登录。	Unable to confirm account identity. Sign in using this account's browser profile first.
+请先关闭此账号的独立浏览器窗口，再开始守护；其他账号窗口可保留。	Close this account's browser window before starting monitoring. Other account windows can remain open.
+未找到 Edge 或 Chrome。	Edge or Chrome not found.
+账号浏览器启动失败。	Account browser failed to start.
+账号浏览器未提供本地自动启动接口，请更新 Edge 或 Chrome 后重试。	The account browser did not provide a local launch interface. Update Edge or Chrome and try again.
+账号浏览器本地接口返回无效。	Invalid response from the account browser's local interface.
+浏览器本地接口消息无效。	Invalid local browser interface message.
+浏览器未接受官方网页启动请求。	The browser did not accept the official web launch request.
+浏览器本地接口未返回启动结果。	The local browser interface did not return a launch result.
+浏览器接口响应过大。	Browser interface response is too large.
+Rain Strap 本地 Roblox 启动器、图形设置与账号多开器	Rain Strap local Roblox launcher, graphics settings and account manager
+代理证书记录无效，请先移除代理证书。	Invalid proxy certificate record. Remove the proxy certificate first.
+代理证书标识损坏，未删除任何证书。	Proxy certificate ID is damaged. No certificates were deleted.
+hosts 不能是链接文件。	The hosts file must not be a link.
+ERROR 另一个资源代理正在管理路由。	ERROR Another resource proxy is managing routing.
+hosts 已被其他程序更改，请重试。	Another program changed hosts. Try again.
+无法启动路由恢复助手。	Unable to start the routing recovery helper.
+未收到恢复结果	No recovery result received
+已清理 Rain Strap 旧资源路由，并刷新 DNS 缓存。	Old Rain Strap resource routes removed and DNS cache refreshed.
+缓存目录已被其他文件占用。	The cache folder is occupied by another file.
+缓存目录标记无效。	Invalid cache folder marker.
+缓存内容无效。	Invalid cache content.
+缓存包含链接文件。	The cache contains a link.
+HTTP 行超过限制。	HTTP line exceeds the limit.
+HTTP 头超过限制。	HTTP headers exceed the limit.
+HTTP 头无效。	Invalid HTTP header.
+HTTP 头包含无效字符。	HTTP header contains invalid characters.
+HTTP 分帧头重复。	Duplicate HTTP framing header.
+不支持的 HTTP 编码。	Unsupported HTTP encoding.
+HTTP 块无效。	Invalid HTTP chunk.
+HTTP 尾部无效。	Invalid HTTP trailer.
+HTTP 块分隔错误。	Invalid HTTP chunk separator.
+资源响应超过限制。	Resource response exceeds the limit.
+代理运行中 · 请求 	Proxy running · Requests: 
+ · 失败 	 · Failed: 
+上游返回格式无法处理。	Unsupported upstream response format.
+，响应 	, response: 
+ 字节（空资源请求，无凭据）。	 bytes (empty resource request, no credentials).
+资源代理未启用。	Resource proxy is disabled.
+上游 DNS 无效或存在未恢复的旧路由。	Invalid upstream DNS or leftover routing.
+路由助手未能就绪。	Routing helper did not become ready.
+代理仅允许资源 GET / POST / HEAD。	The proxy allows only resource GET / POST / HEAD requests.
+代理不接受此主机。	The proxy does not accept this host.
+资源路径无效。	Invalid resource path.
+预加载缓存缺失。	Preload cache is missing.
+上游连接超时。	Upstream connection timed out.
+无法连接 Roblox 资源上游。	Cannot connect to the Roblox resource server.
+无恢复结果	No recovery result
+代理已停止，hosts 路由已恢复。	Proxy stopped and hosts routing restored.
+代理已停止，但路由恢复未确认：	Proxy stopped, but routing recovery is unconfirmed: 
+。请点击修复残留路由。	. Click Repair leftover routing.
+代理已停止，路由恢复待确认：	Proxy stopped; routing recovery pending: 
+代理未建立路由。	Proxy routing was not established.
+背景调色资源缺失。	Background color resources are missing.
+正在等待另一个客户端更新任务…	Waiting for another client update…
+Roblox 已是最新版本。	Roblox is up to date.
+发现新版 Roblox，正在自动下载…	A Roblox update is available. Downloading automatically…
+Roblox 已自动更新到最新版本。	Roblox updated to the latest version.
+无法检查或下载 Roblox 最新版本，请检查网络后重试。	Unable to check or download Roblox updates. Check your connection and retry.
+更新暂未完成，保留现有客户端；下次启动将重试。	Update incomplete. Your current client is kept. Retrying on the next launch.
+版本服务返回异常状态。	The version service returned an unexpected status.
+版本服务响应过大。	Version service response is too large.
+版本编号无效。	Invalid version identifier.
+该版本的官方下载清单暂不可用。	The official download manifest for this version is temporarily unavailable.
+官方版本响应无效。	Invalid official version response.
+官方版本号无效。	Invalid official version number.
+最近三个较旧 Windows Player 构建；下载前已检查官方包清单。	The three previous Windows Player builds; official manifests were checked before download.
+归档仅找到 	The archive contains only 
+ 个可用旧版本；未补入更早版本。	 available previous versions. Earlier builds were not added.
+历史版本暂不可用：	Version history is temporarily unavailable: 
+；仍可下载最新 LIVE。	. You can still download the latest LIVE release.
+版本号无效。	Invalid version number.
+客户端下载配置损坏，请检查 client-install.json。	Client download settings are damaged. Check client-install.json.
+另一个 Rain Strap 正在管理客户端，请稍后重试。	Another Rain Strap is managing the client. Try again later.
+请选择空目录，避免覆盖其他文件。	Choose an empty folder to avoid overwriting other files.
+客户端目录标记无效。	Invalid client folder marker.
+客户端资源路径不支持链接目录。	Client resource paths cannot use linked folders.
+清理路径越界。	Cleanup path is outside the allowed folder.
+缓存中存在链接文件。	A link exists in the cache.
+尚无 Rain Strap 下载缓存。	No Rain Strap download cache yet.
+客户端下载缓存已清理；已安装版本和账号资料保留。	Download cache cleared. Installed versions and account data are kept.
+新旧目录不能相互包含。	The old and new folders must not contain each other.
+目标已有同名版本，请选择空目录。	The target already contains this version. Choose an empty folder.
+资源包含链接文件。	Resources contain a link.
+目标已有同名资源，请选择空目录。	The target already contains a matching resource. Choose an empty folder.
+不支持的 Roblox 下载清单。	Unsupported Roblox download manifest.
+下载清单条目无效。	Invalid download manifest entry.
+官方新增资源包尚不支持：	A new official package is not supported yet: 
+；请更新启动器。	. Update the launcher.
+清单不是完整 Windows Player 或资源过大。	The manifest is not a complete Windows Player, or its resources are too large.
+目标版本目录不完整，请先手动检查该目录。	The target version folder is incomplete. Check it manually first.
+目标磁盘空间不足。	Not enough free space on the target disk.
+下载 	Downloading 
+资源校验失败：	Resource verification failed: 
+校验并解包 	Verifying and extracting 
+验证 Roblox 官方数字签名…	Verifying the official Roblox digital signature…
+客户端缺少 content 资源。	The client is missing content resources.
+客户端下载与校验完成。	Client download and verification complete.
+资源长度不匹配。	Resource length mismatch.
+资源大小超限。	Resource size exceeds the limit.
+资源校验失败。	Resource verification failed.
+，请检查网络后重试；已校验资源会复用。	. Check your connection and retry. Verified resources will be reused.
+资源包包含不安全路径。	The package contains an unsafe path.
+资源包路径越界。	Package path is outside the target folder.
+资源包文件数量超限。	Too many files in the package.
+资源包不允许链接。	Links are not allowed in packages.
+资源解压大小超限。	Extracted package size exceeds the limit.
+资源展开大小异常。	Unexpected extracted resource size.
+资源文件不完整。	Incomplete resource file.
+未找到 RobloxPlayerBeta.exe。	RobloxPlayerBeta.exe not found.
+Roblox 数字签名验证失败（0x	Roblox signature verification failed (0x
+客户端签名发布者不是 Roblox Corporation。	The client's signature publisher is not Roblox Corporation.
+未检测到 Roblox 本地客户端，请先安装官方客户端。	Local Roblox client not found. Install the official client first.
+启动计划已写入：	Launch plan written to: 
+；没有启动任何进程。	; no processes were started.
+缺少启动命令。	Missing launch command.
+未知命令：	Unknown command: 
+本地客户端使用其自身登录状态，--profile 不能切换雨中心浏览器账号；未执行启动。	The local client uses its own sign-in. --profile cannot switch Rain Center browser accounts. Nothing was launched.
+此命令不接受参数：	This command does not accept arguments: 
+参数重复：	Duplicate argument: 
+参数缺少值：	Missing argument value: 
+需要 --game <游戏ID或官方链接>。	Requires --game <game ID or official URL>.
+游戏地址无效；请使用数字 ID、普通官方游戏链接或受支持的 roblox://experiences/start 深层链接。	Invalid game address. Use a numeric ID, official game URL or supported roblox://experiences/start deep link.
+RainStrap.exe --launch --game <游戏ID或链接>\nRainStrap.exe --open-app\nRainStrap.exe --plan --game <游戏ID或链接> [--output <JSON文件>]	RainStrap.exe --launch --game <game ID or URL>\nRainStrap.exe --open-app\nRainStrap.exe --plan --game <game ID or URL> [--output <JSON file>]
+\n\n用法：\n	\n\nUsage:\n
+Rain Strap · 命令行参数	Rain Strap · Command line
+崩溃重启设置无效。	Invalid crash recovery settings.
+重启账号资料标识无效。	Invalid recovery account profile ID.
+请填写官方 HTTPS 私服链接。	Enter an official HTTPS private server URL.
+私服链接参数无效。	Invalid private server URL parameters.
+私服链接含重复或无效参数。	Private server URL has duplicate or invalid parameters.
+仅支持 privateServerLinkCode 私服链接，或 type=Server 的官方分享链接。	Only privateServerLinkCode URLs and official type=Server share links are supported.
+此客户端已退出或无法绑定。	This client exited or cannot be bound.
+等待此账号首次进入游戏 · 尚未绑定 PID	Waiting for this account to join · No PID bound
+无法确认进程状态 · 保持监控	Cannot confirm process state · Monitoring continues
+守护中 · PID 	Monitoring · PID 
+已确认 PID 退出 · 	PID exit confirmed · Rejoining in 
+ 秒后重连	 seconds
+正在等待可绑定的客户端	Waiting for a client to bind
+此账号有多个进程 · 无法确定绑定，暂停操作	Multiple processes for this account · Binding is ambiguous; paused
+已发起启动 · 等待新 PID 和账号日志确认（最多 120 秒）	Launch requested · Waiting for new PID and account logs (up to 120 s)
+未确认新客户端账号 · 已暂停，请检查浏览器提示或登录状态	New client account unconfirmed · Paused. Check browser prompts or sign-in
+等待前一个账号的启动结果	Waiting for the previous account's launch result
+达到连续重启上限 · 已暂停	Consecutive restart limit reached · Paused
+正在使用选定账号请求重连 · 第 	Requesting rejoin for the selected account · Attempt 
+ 次	 attempts
+已发起启动 · 等待新 PID 确认	Launch requested · Waiting for a new PID
+自动启动未完成 · 已暂停，请检查该账号浏览器或手动重试	Automatic launch incomplete · Paused. Check the account browser or retry manually
+配置档名称无效（1～48 字符）。	Invalid profile name (1–48 characters).
+未知媒体目录。	Unknown media folder.
+目标位置存在其他文件，未修改。	Other files exist at the target. Nothing was changed.
+备份位置已存在，未移动媒体目录。	Backup location already exists. Media was not moved.
+恢复位置已被占用；媒体仍保存在备份目录。	The restore location is occupied. Media remains in the backup folder.
+多个客户端运行中，跳过自动重连以免混用账号。	Multiple clients running. Skipping auto reconnect to avoid mixing accounts.
+断线重连缺少游戏目标。	Auto reconnect needs a game target.
+响应过大。	Response is too large.
+请输入有效 Place ID。	Enter a valid Place ID.
+地区服务响应格式不受支持。	Unsupported region service response format.
+FFlags 应用目标无效。	Invalid FFlags target.
+FFlags 工作台配置无效。	Invalid FFlags workspace configuration.
+不支持的 NVIDIA 设置编号或数值。	Unsupported NVIDIA setting ID or value.
+资源代理参数无效（缓存 1～32 GB，头像账号为数字 ID）。	Invalid proxy settings (cache: 1–32 GB; avatar account: numeric ID).
+值与选择的类型不匹配。	Value does not match the selected type.
+内置官方快照 · 2026-11-10	Built-in official snapshot · 2026-11-10
+本地缓存 · 	Local cache · 
+官方白名单响应不完整。	Incomplete official allowlist response.
+官方白名单格式无效。	Invalid official allowlist format.
+官方白名单为空或包含无效名称。	The official allowlist is empty or has invalid names.
+官方在线更新 · 	Updated from official API · 
+ 个官方允许的本地标志；允许写入不代表游戏实际采纳。	 officially allowed local flags. Permission to write does not guarantee the game uses them.
+导入内容不能超过 1 MB（Base64 编码前）。	Imported content must not exceed 1 MB before Base64 encoding.
+JSON 不能超过 1 MB。	JSON must not exceed 1 MB.
+JSON 中没有标志。	No flags in the JSON.
+合并后的配置超过 1 MB，未修改草稿。	Merged configuration exceeds 1 MB. The draft is unchanged.
+新名称已存在，请选择该条目编辑。	The new name already exists. Select that entry to edit.
+配置超过 1 MB。	Configuration exceeds 1 MB.
+未核实	Unverified
+FFlags 管理已关闭；偏好已保存，未写入客户端。	FFlags management is off. Preferences saved; client unchanged.
+部分目标已应用：\n	Applied to some targets:\n
+\n其余目标未完成：	\nRemaining targets incomplete: 
+没有检测到 Roblox Player；未开始应用。 	Roblox Player not found. No changes applied.
+没有检测到 Roblox Studio；未开始应用。请安装 Studio 或选择 Player。	Roblox Studio not found. Install Studio or select Player. No changes applied.
+应用目标无效。	Invalid apply target.
+此安装目录需要写入权限。请为 Roblox 安装目录提供权限，或使用官方标准安装位置。	Write access is required. Grant access to the Roblox installation folder or use a standard official installation location.
+已取消管理员授权，Roblox 画面设置未应用。	Administrator permission cancelled. Roblox graphics settings were not applied.
+未能启动设置应用程序。	Unable to start the settings helper.
+画面设置应用失败，请查看管理员窗口中的错误信息。	Graphics settings failed. Check the administrator window for details.
+画面设置已应用；若原配置存在，已保留备份。下次启动 Roblox 时读取。\n配置目录：	Graphics settings applied. Existing settings were backed up. Roblox reads them on its next launch.\nConfiguration folder: 
+画面设置请求格式无效。	Invalid graphics settings request.
+只允许为标准安装目录的 Roblox 客户端应用设置。	Settings can be applied only to Roblox clients in standard installation folders.
+Rain Strap · 画面设置	Rain Strap · Graphics settings
+设置请求路径无效。	Invalid settings request path.
+设置请求文件无效。	Invalid settings request file.
+界面语言无效。	Invalid interface language.
+关闭行为无效。	Invalid close behavior.
+纹理质量必须为默认或 0～3。	Texture quality must be default or 0–3.
+抗锯齿必须为默认、1、2 或 4。	Anti-aliasing must be default, 1, 2 or 4.
+状态刷新间隔必须为 2～60 秒。	Status refresh interval must be 2–60 seconds.
+Roblox 音量必须为默认或 0～100%。	Roblox volume must be default or 0–100%.
+游戏地址不能为空值或超过 4096 个字符。	Game address must not be null or exceed 4,096 characters.
+多开启动间隔必须为 2～30 秒。	Account launch interval must be 2–30 seconds.
+FFlags 工作台参数为空。	FFlags workspace settings are empty.
+崩溃重启参数为空。	Crash recovery settings are empty.
+外观主题设置无效。	Invalid appearance theme.
+地区设置无效。	Invalid region setting.
+外观参数为空。	Appearance settings are empty.
+启动器设置必须是 JSON 对象。	Launcher settings must be a JSON object.
+启动器设置 JSON 无效，原文件未覆盖。	Invalid launcher settings JSON. The original file was not overwritten.
+启动器设置格式无效，原文件未覆盖。	Invalid launcher settings format. The original file was not overwritten.
+设置目录为空。	Settings folder is empty.
+FFlags 管理已关闭，未写入客户端。此前配置保持原状。	FFlags management is off. The client and previous configuration are unchanged.
+未找到 Roblox 客户端。	Roblox client not found.
+目标必须是已安装的 Roblox Player 或 Studio。	The target must be an installed Roblox Player or Studio.
+未检测到 Roblox 客户端。	Roblox client not detected.
+当前版本尚未装配 FFlags。	No FFlags installed for this version yet.
+配置文件超过 16 MB，无法预览。	Configuration exceeds 16 MB and cannot be previewed.
+ 项已写入 · 当前客户端版本	 entries written · Current client version
+FFlags 管理已关闭，未写入客户端。	FFlags management is off. Nothing written to the client.
+已使用 Roblox 默认画面设置；没有创建配置文件。\n配置位置：	Using Roblox graphics defaults. No configuration file created.\nConfiguration path: 
+FFlags 管理记录损坏，原配置未覆盖。	FFlags management record is damaged. Original configuration kept.
+FFlags 管理记录损坏。	FFlags management record is damaged.
+设置已写入，下次启动 Roblox 时读取。\n配置位置：	Settings written. Roblox reads them on its next launch.\nConfiguration path: 
+\n原配置不存在，无需备份。	\nNo original configuration exists; no backup needed.
+\n备份位置：	\nBackup path: 
+FFlags 管理记录损坏，未清理旧画质配置。	FFlags management record is damaged. Old graphics configuration kept.
+Roblox 配置必须是 JSON 对象，原文件未覆盖。	Roblox configuration must be a JSON object. Original file kept.
+Roblox 配置 JSON 无效，原文件未覆盖。	Invalid Roblox configuration JSON. Original file kept.
+Roblox 配置格式无效，原文件未覆盖。	Invalid Roblox configuration format. Original file kept.
+请先关闭所有 Roblox 	First close all Roblox 
+，再应用设置。	, then apply the settings.
+FFlags JSON 不得超过 1 MB 字符。	FFlags JSON must not exceed 1 MB of characters.
+FFlags 必须是 JSON 对象。	FFlags must be a JSON object.
+FFlag 名称无效。	Invalid FFlag name.
+FFlags 只支持字符串、数字和布尔值。	FFlags support strings, numbers and booleans only.
+FFlags JSON 无效，原配置未覆盖。	Invalid FFlags JSON. Original configuration kept.
+此设置正由另一个 Rain Strap 操作，请稍后再试。	Another Rain Strap is changing these settings. Try again later.
+设置文件已被其他程序更改，本次没有覆盖，请重新读取后重试。	Another program changed the settings file. It was not overwritten. Reload and retry.
+启动链接无效，请从 Roblox 官方页面重试。	Invalid launch link. Try again from the official Roblox website.
+请从固定位置的 RainStrap.exe 启用接管。	Enable web launch from RainStrap.exe in a permanent location.
+请从当前 Rain Strap 启动器启用接管，并保留它的位置和文件名。	Enable web launch from the current Rain Strap launcher and keep its location and filename unchanged.
+已接管 Roblox 网页启动，原关联已备份。请保留当前启动器的位置和文件名。	Roblox web launch is now handled by Rain Strap. The original association is backed up. Keep this launcher's location and filename unchanged.
+启动时自动检查 Rain Strap 新版本。	Check for Rain Strap updates automatically at startup.
+版本 v1.0.1T · by:Qyuki_QAQ	Version v1.0.1T · by:Qyuki_QAQ
+版本 v1.0.1T	Version v1.0.1T
+版本 	Version 
+检查启动器更新	Check launcher updates
+安装并重启启动器	Install and restart
+正在检查启动器更新…	Checking launcher updates…
+正在下载启动器更新…	Downloading launcher update…
+Rain Strap 已是最新版本。	Rain Strap is up to date.
+新版已下载，安装时将保留个人资料。	The update is ready. Installation preserves your data.
+新版已下载，可在设置中安装并重启。	The update is ready. Install and restart from Settings.
+暂时无法检查更新，原程序仍可使用。	Update check is unavailable. Your current launcher still works.
+请先停止守护、账号队列和客户端任务，再安装更新。	Stop crash recovery, the account queue and client tasks before installing.
+安装新版将关闭并重新打开 Rain Strap，保留账号、歌单和设置。是否继续？	Installing closes and reopens Rain Strap while preserving accounts, playlists and settings. Continue?
+更新安装未完成：	Update installation did not finish: 
+协议备份不完整，未修改关联。	Protocol backup is incomplete. Associations unchanged.
+没有 Rain Strap 保存的原关联。	No original association saved by Rain Strap.
+原关联备份路径无效。	Invalid original association backup path.
+关联已由其他程序修改，Rain Strap 没有覆盖它。	Another program changed the association. Rain Strap did not overwrite it.
+已恢复 	Restored 
+ 项原启动关联。	 original launch associations.
+原关联备份无效。	Invalid original association backup.
+原关联备份值无效，未修改关联。	Invalid original association backup value. Association unchanged.
+协议备份类型无效。	Invalid protocol backup type.
+协议备份字符串数组无效。	Invalid protocol backup string array.
+协议备份字符串无效。	Invalid protocol backup string.
+读取系统内存失败	Could not read system memory
+读取客户端启动时间失败	Could not read client start time
+读取客户端路径失败	Could not read client path
+读取内存限制失败	Could not read memory limit
+Windows 未接受内存限制	Windows did not accept the memory limit
+读取客户端内存失败	Could not read client memory
+Windows 未允许清理该客户端	Windows did not allow cleaning this client
+：权限不足或客户端禁止此操作	: insufficient permission or blocked by the client
+（错误 	 (error 
+Windows 没有确认新的常驻内存上限。	Windows did not confirm the new resident memory limit.
+客户端已退出。	The client has exited.
+该限制已被其他程序改变，已保留现有设置。	Another program changed this limit. Existing settings kept.
+已恢复该客户端原来的内存策略。	Original client memory policy restored.
+请先选择客户端。	Select a client first.
+目标不是当前会话的 Roblox 游戏客户端。	The target is not a Roblox game client in this session.
+无法管理该客户端	Cannot manage this client
+原客户端已退出，请刷新列表重新选择。	The original client has exited. Refresh the list and select again.
+进程路径与 Roblox 客户端不匹配。	Process path does not match the Roblox client.
+请输入 256～	Enter an integer between 256 and 
+ 之间的整数 MB。	 MB.
+已设置 PID 	Set PID 
+ 的常驻物理内存上限：	 resident memory limit: 
+该客户端没有 Rain Strap 设置的限制。	This client has no limit set by Rain Strap.
+工作集暂时下降 	Working set temporarily reduced by 
+ MB；游戏继续运行时可能回升。	 MB. Usage may rise again as the game runs.
+没有找到可读取的 Roblox 客户端。	No readable Roblox clients found.
+已清理 	Cleaned 
+ 个客户端，工作集暂时下降 	 clients; working set temporarily reduced by 
+ 个失败或已退出	 failed or exited
+。占用可能回升。	. Memory usage may rise again.
+恢复内存策略失败：	Could not restore memory policy: 
+模组目录需要写入权限；自动授权只支持官方标准安装目录。	Write access is required for the mod folder. Automatic elevation supports standard official installation folders only.
+已取消管理员授权。	Administrator permission cancelled.
+未启动资源应用程序。	Resource helper did not start.
+资源处理失败，请查看管理员窗口的提示。	Resource processing failed. Check the administrator window.
+已恢复当前版本原始资源。	Original resources restored for this version.
+资源已应用到 	Resources applied to 
+ 当前版本。	 current version.
+资源操作参数无效。	Invalid resource operation arguments.
+只支持官方标准客户端安装目录。	Only standard official client installation folders are supported.
+Rain Strap · 资源模组	Rain Strap · Resource mods
+模组 ID 无效。	Invalid mod ID.
+模组包含非法路径。	The mod contains an invalid path.
+模组文件必须位于 content 目录。	Mod files must be inside the content folder.
+不支持此资源类型：	Unsupported resource type: 
+请选择 Player 或 Studio。	Select Player or Studio.
+模组包含重复路径。	The mod contains duplicate paths.
+模组超过 2000 文件或 128 MB。	The mod exceeds 2,000 files or 128 MB.
+压缩包没有资源。	No resources in the archive.
+自定义资源不能超过 16 MB。	Custom resources must not exceed 16 MB.
+光标需要 PNG 图片。	Cursors require PNG images.
+光标尺寸不得超过 512 像素。	Cursor dimensions must not exceed 512 pixels.
+死亡音效需要 OGG。	The death sound must use OGG.
+OGG 文件头无效。	Invalid OGG file header.
+字体需要 TTF 或 OTF。	Fonts must use TTF or OTF.
+字体文件头无效。	Invalid font file header.
+请填写 HTTPS ZIP 直链。	Enter a direct HTTPS ZIP URL.
+下载重定向必须使用 HTTPS。	Download redirects must use HTTPS.
+下载不得超过 64 MB。	Downloads must not exceed 64 MB.
+下载的资源包	Downloaded resource pack
+请先关闭 Roblox Player 和 Studio。	Close Roblox Player and Studio first.
+未找到 	Not found: 
+，请先安装官方客户端。	. Install the official client first.
+已应用 	Applied 
+ 个模组 / 	 mods / 
+ 个资源。网页启动同一版本也会读取；客户端更新后需重新应用。	 resources. Web launches of the same version use these too. Reapply after client updates.
+资源路径越界。	Resource path is outside the allowed folder.
+资源路径包含链接。	Resource path contains a link.
+未找到客户端。	Client not found.
+已恢复当前版本的原始资源。	Original resources restored for the current version.
+资源被其他程序修改，已保留：	Resource changed by another program; kept: 
+原资源备份缺失：	Original resource backup missing: 
+请先自行退出 Roblox 和其他多开工具，再启用多开。	Close Roblox and other multi-instance tools before enabling multiple instances.
+多开互斥体已被占用，请先退出其他多开工具或 Roblox。	The multi-instance mutex is already in use. Close other multi-instance tools or Roblox first.
+无法启用多开：	Cannot enable multiple instances: 
+请先勾选至少一个账号。	Select at least one account first.
+账号资料无效。	Invalid account profile.
+选择中包含重复账号。	Duplicate accounts selected.
+已打开 	Opened 
+ 的独立账号页面（	 account browser page (
+），请确认登录账号并点击 Play。	). Confirm the signed-in account and click Play.
+ 个选定账号页面。请在各页面手动登录并点击 Play；页面打开不代表游戏已经启动。	 selected account pages. Sign in and click Play in each. Opening a page does not mean the game has started.
+不支持的音乐平台。	Unsupported music platform.
+请粘贴 Cookie-Editor 导出的 Header String（非 JSON），最大 32 KB。	Paste a Header String exported by Cookie-Editor (not JSON), up to 32 KB.
+Cookie 格式应为 name=value; name2=value2，请重新导出 Header String。	Cookies must use name=value; name2=value2 format. Export Header String again.
+官方登录接口发生重定向，已停止发送登录信息，请重新导入对应平台的 Cookie。	The official sign-in API redirected. Sign-in data was not forwarded. Import the matching platform's Cookie again.
+平台官方接口未返回可用数据，请检查网络、Cookie 有效期及账号权限。登录信息未发送到其他网站。	The official API returned no usable data. Check your connection, Cookie validity and account access. Sign-in data was not sent to other websites.
+音乐源返回的数据过大。	Music source response is too large.
+音乐源连接失败或超时，请检查接口与网络。	Music source connection failed or timed out. Check the API and your connection.
+请先在“音乐源”填写	First enter the 
+接口地址。此平台首版通过兼容 API 服务接入。	 API URL in Music sources. This platform uses a compatible API service.
+酷狗 / MoeKoe 搜索暂不可用，接口可能要求登录或验证。	KuGou / MoeKoe search is unavailable. The API may require sign-in or verification.
+未知歌手	Unknown artist
+未知创作者	Unknown creator
+请输入 1–200 字的歌曲或歌手名。	Enter a song or artist name of 1–200 characters.
+超时	Timed out
+暂不可用	Temporarily unavailable
+QQ 音乐请输入 1–60 字的歌曲或歌手名。	For QQ Music, enter a song or artist name of 1–60 characters.
+本地歌曲已移动或不存在，请重新导入。	The local song was moved or no longer exists. Import it again.
+这首 Audius 歌曲当前不可公开播放，请换一首免费歌曲。	This Audius song is not publicly playable. Choose another free song.
+酷狗公开搜索可用；播放这首歌需要先在“音乐源”配置 MoeKoe / KuGouMusicApi 兼容服务地址。MoeKoe 网站或 GitHub 地址不是 API 地址。	KuGou public search is available. Configure a compatible MoeKoe / KuGouMusicApi service under Music sources to play this song. The MoeKoe website and GitHub URL are not API addresses.
+平台未返回可播放地址。歌曲可能需要登录或会员，请使用官方页面，或检查音乐源接口。不会绕过付费权限。	The platform returned no playable URL. The song may require sign-in or membership. Use the official page or check your API. Paid access is not bypassed.
+免费音乐源未返回可用音频，请换一首歌曲。	The free source returned no usable audio. Choose another song.
+免费音乐源音频连接失败，请稍后重试或换一首。	Unable to connect to the free audio source. Retry later or choose another song.
+网易云当前只授予试听权限。请确认账号会员、单曲购买及地区权限，或前往官方页面播放。	NetEase granted preview access only. Check membership, song purchases and region access, or use the official page.
+酷狗当前只授予试听权限。请检查网页登录是否仍有效，以及账号是否拥有此歌曲的播放权限。	KuGou granted preview access only. Check that your web sign-in is valid and your account can play this song.
+不支持的登录音乐平台。	Unsupported music sign-in platform.
+未授权返回可播放地址。请检查 Cookie 是否过期、账号会员和歌曲权限；部分歌曲或网页登录接口可能暂不支持，可在官方页面确认。	No authorized playback URL. Check Cookie expiry, membership and song access. Some songs or web sign-in APIs may be unsupported. Confirm on the official page.
+正在获取歌曲与歌词…	Fetching song and lyrics…
+正在播放 · 	Playing · 
+队列播放完毕	End of queue
+无法播放：地址已失效、平台限制或系统不支持此编码。可导入本地歌曲，或打开官方页面。	Cannot play: expired URL, platform restriction or unsupported codec. Import local audio or use the official page.
+音频加载超时，请更换歌曲或检查音乐源。	Audio loading timed out. Choose another song or check the source.
+获取歌曲超时，请检查网络或更换音乐源。	Fetching the song timed out. Check your connection or change the source.
+已暂停	Paused
+不支持的歌词时间格式。	Unsupported lyric time format.
+歌词时间无效。	Invalid lyric timestamp.
+歌词时间标签过多。	Too many lyric timestamps.
+请选择已安装的 Roblox 官方客户端。	Choose an installed official Roblox client.
+请输入游戏数字 ID、官方游戏链接（不含查询参数）或 roblox://experiences/start 深层链接。网页私服邀请链接需先在官方客户端处理。	Enter a numeric game ID, official game URL without query parameters or roblox://experiences/start deep link. Handle web private server invites in the official client first.
+启动页面未创建进程。	The launch page did not create a process.
+已打开 Rain Strap 启动页面。登录与进游戏结果请以 Roblox 客户端为准。	Rain Strap launch page opened. Check Roblox for sign-in and game joining results.
+未找到 NVIDIA 驱动；此分区仅支持 NVIDIA 显卡。	NVIDIA driver not found. This section requires an NVIDIA GPU.
+驱动未提供 NVAPI。	The driver does not provide NVAPI.
+初始化 NVIDIA	Initialize NVIDIA
+NVIDIA 驱动不支持此设置接口。	The NVIDIA driver does not support this settings interface.
+NVIDIA 驱动要求管理员权限。	The NVIDIA driver requires administrator permission.
+失败，NVAPI 	 failed, NVAPI 
+；尚未保存本次更改。	; these changes have not been saved.
+NVIDIA 名称过长。	NVIDIA name is too long.
+创建驱动会话	Create driver session
+读取驱动设置	Read driver settings
+查找游戏配置	Find game settings
+查找配置档	Find profile
+创建游戏配置档	Create game profile
+关联游戏程序	Associate game executable
+读取设置	Read settings
+NVIDIA 设置并非 DWORD。	The NVIDIA setting is not a DWORD.
+恢复设置	Restore settings
+修改驱动设置	Change driver settings
+已连接 NVIDIA 驱动 · 尚无 Roblox 专用配置	NVIDIA connected · No Roblox profile yet
+已连接 NVIDIA 驱动 · Roblox 专用配置可用	NVIDIA connected · Roblox profile available
+驱动备份过大，未修改设置。	Driver backup is too large. Settings unchanged.
+驱动备份损坏，未改动驱动。	Driver backup is damaged. Driver unchanged.
+驱动备份条目无效。	Invalid driver backup entry.
+保存驱动配置	Save driver configuration
+ 项 NVIDIA 专用设置；保留其他程序的后续修改。驱动覆盖不保证游戏支持 DLSS 等原生功能。	 NVIDIA profile settings. Later changes by other programs are kept. Driver overrides do not add native features such as DLSS to unsupported games.
+无法启动驱动助手。	Unable to start the driver helper.
+驱动应用未完成；原生助手报告错误或授权被取消。	Driver operation incomplete. The helper reported an error or elevation was cancelled.
+驱动助手已完成恢复。	Driver helper finished restoring.
+驱动助手已完成应用。	Driver helper finished applying.
+旧资料未完全迁移，原资料已保留。请关闭旧版 Rain Strap 和账号浏览器后重试。详情：	Old data migration is incomplete. Original data is kept. Close old Rain Strap and account browsers, then retry. Details: 
+未复制链接目录：	Linked folder not copied: 
+不能迁移文件链接。	File links cannot be migrated.
+背景资源路径越界。	Background resource path is outside the allowed folder.
+配置 JSON 无效，原文件未修改。	Invalid configuration JSON. Original file unchanged.
+未知命令行参数。	Unknown command-line argument.
+无法写入错误记录	Unable to write an error report
+Rain Strap 遇到错误：\n	Rain Strap encountered an error:\n
+\n\n记录位置：	\n\nReport location: 
+账号资料标识无效。	Invalid account profile ID.
+雨中心配置为空。	Rain Center configuration is empty.
+未命名账号	Unnamed account
+请输入账号别名。	Enter an account alias.
+账号别名最多 40 个字符。	Account aliases are limited to 40 characters.
+账号列表格式无效，原文件未修改。	Invalid account list format. Original file unchanged.
+已经存在同名账号别名。	This account alias already exists.
+请输入 Roblox 用户名或数字用户 ID，不是显示名称。	Enter a Roblox username or numeric user ID, not a display name.
+没有找到这个 Roblox 用户名。	Roblox username not found.
+账号查询返回了无效用户 ID。	The account lookup returned an invalid user ID.
+用户 ID 必须大于 0。	User ID must be greater than 0.
+官方接口返回的账号信息无效。	The official API returned invalid account information.
+账号接口返回格式无效。	Invalid account API response format.
+账号接口响应无效或过大。	Account API response is invalid or too large.
+账号接口响应过大。	Account API response is too large.
+已从此进程日志识别 · 正在读取公开资料	Identified from this process log · Reading public profile
+正在读取此客户端日志…	Reading this client's log…
+等待进入游戏 · 日志尚无账号 ID	Waiting to join · No account ID in the log yet
+日志暂不可读 · 稍后自动重试	Log temporarily unreadable · Retrying automatically
+无权读取日志 · 可手动关联	No permission to read logs · Link manually
+已关闭 	Closed 
+ 个 Roblox 游戏进程	 Roblox game processes
+ 个未能退出。	 could not exit.
+ 人 · 	 players · 
+请输入游戏 ID 或不含私服访问码的普通游戏链接。	Enter a game ID or public game URL without a private server code.
+公开服务器优选不能用于私服或固定服务器链接。	Public server selection cannot be used with private or fixed server links.
+官方服务器列表格式无效。	Invalid official server list format.
+分页游标过长。	Pagination cursor is too long.
+Roblox 查询限流，请稍后重试。	Roblox rate limit reached. Try again later.
+无法读取官方服务器列表。	Unable to read the official server list.
+无法通过 Windows 代理查询，请检查加速器或系统代理。	Could not query through the Windows proxy. Check your accelerator or proxy settings.
+当前 Windows 代理未提供可用的 HTTP 代理地址。	The current Windows proxy did not provide a supported HTTP proxy address.
+进程工作集	Process working sets
+系统文件缓存	System file cache
+待机缓存	Standby cache
+未能启动系统清理助手。	Unable to start the system cleanup helper.
+整机清理未返回有效结果，无法确认完成情况。	System cleanup returned no valid result. Completion cannot be confirmed.
+；系统内存采样失败，无法计算变化。	; memory sampling failed, so the change cannot be calculated.
+已取消管理员授权，未执行整机清理。	Administrator permission cancelled. System cleanup was not run.
+系统清理结果无效。	Invalid system cleanup result.
+：完成	: done
+：未完成（权限不足或系统不支持）	: incomplete (insufficient permission or unsupported system)
+。系统可用内存 	. System available memory: 
+ GB（变化 	 GB (change: 
+ MB）。待机缓存原本属于可用内存；占用会随使用回升。	 MB). Standby cache already counts as available memory. Usage will rise again.
+无法检查更新，请在启动设置中重试。	Unable to check for updates. Retry in Launch settings.
+
+打开 / 收起调色器	Open / close color picker
+请输入 0～255 的整数。	Enter an integer from 0 to 255.
+点击色块展开调色器。后置板起点与终点共用不透明度。	Click a swatch to edit. Both backdrop colors share opacity.
+主按钮	Primary button
+副按钮	Secondary button
+主按钮文字	Primary button text
+副按钮文字	Secondary button text
+按钮	Buttons
+不透明度	Opacity
+粘贴私人服务器链接 → 选择账号 → 启动并守护。已在运行的账号直接守护，未运行的账号自动加入。	Paste a private server link, select accounts, then start monitoring. Running accounts are monitored; missing accounts join automatically.
+1. 私人服务器链接	1. Private server link
+粘贴 Roblox 私人服务器页面生成的完整链接，无需转换为协议。	Paste the complete link generated on the Roblox private server page. No protocol conversion needed.
+粘贴链接	Paste link
+剪贴板没有文本链接。	No text link in the clipboard.
+无法读取剪贴板，请直接粘贴到输入框。	Unable to read the clipboard. Paste directly into the input.
+支持 Roblox 生成的 share?code=…&type=Server 链接。	Supports Roblox-generated share?code=…&type=Server links.
+如何获取私人服务器链接？	How do I get a private server link?
+Roblox 游戏页面 → 服务器 → 你的私人服务器 → 配置 → 复制下方的「私人服务器链接」。粘贴完整链接即可。不要复制浏览器地址栏的配置页地址；重新生成链接后，需要在这里重新粘贴。	Roblox game page → Servers → Your private server → Configure → Copy the Private Server Link below. Paste the complete link here, rather than the configure page address. Paste again if you regenerate it.
+2. 选择账号 · 已选 	2. Accounts · Selected: 
+管理账号	Manage accounts
+账号来自账号多开器。请先在各账号的独立网页中完成登录；首次启动时，浏览器可能需要你允许打开 Roblox。	Accounts come from the account manager. Sign in to each browser profile first. On the first launch, your browser may ask you to allow Roblox to open.
+游戏退出后，再等待这段时间重新加入	Wait this long after the game exits before rejoining
+高级设置	Advanced settings
+启动并守护	Start and monitor
+未开启 · 填写链接并选择账号后，点击「启动并守护」。	Inactive · Add a link, select accounts, then click Start and monitor.
+只有显示「守护中 · PID …」才表示已绑定游戏。隐藏到托盘后继续守护；手动退出游戏也会重启，离开前请先停止守护。退出启动器会停止守护，下次打开需重新开启。	Monitoring · PID … confirms the game is bound. Monitoring continues in the tray. Manual game exits also trigger a restart, so stop monitoring first. Exiting the launcher stops monitoring; enable it again next time.
+已识别 Roblox 私人服务器分享链接。	Roblox private server share link recognized.
+已识别 Roblox 私人服务器邀请链接。	Roblox private server invite link recognized.
+正在确认登录账号…	Checking signed-in account…
+ · 连续重启 	 · Consecutive restarts: 
+已绑定 	Bound: 
+ 个账号 · 其余状态见下方	 accounts · See each status below
+多账号启动需要先启用多开。请自行退出游戏，再在账号多开器开启多开后重试。	Multiple account launches require multi-instance mode. Exit your games, enable it in the account manager, then retry.
+此资料登录了重复账号 · 已跳过	This profile uses a duplicate account · Skipped
+登录已确认 · ID 	Sign-in confirmed · ID 
+ · 正在准备守护	 · Preparing monitoring
+未启动：	Not started: 
+未能确认所选账号，请查看下方提示，完成登录后重试。	Unable to confirm the selected accounts. Check the messages below, sign in, then retry.
+其他游戏仍在运行 · 请先启用多开后重试	Other games are running · Enable multiple instances before retrying
+正在打开私人服务器 · 请允许浏览器启动 Roblox	Opening private server · Allow your browser to launch Roblox
+所有账号均已暂停，请查看下方原因后重新开启。	All accounts are paused. Check the reasons below before restarting.
+守护已停止 · 现有游戏保持运行	Monitoring stopped · Existing games keep running
+这是私人服务器配置页，请复制页面下方的「私人服务器链接」。	This is the server configuration page. Copy the Private Server Link near the bottom of that page.
+请粘贴 Roblox 生成的私人服务器链接（share?code=…&type=Server）。	Paste the Roblox-generated private server link (share?code=…&type=Server).
+准备启动或接管已运行的游戏	Preparing to start or monitor the running game
+正在识别已运行的游戏账号 · 暂不重复启动	Identifying running game accounts · Avoiding duplicate launches
+排队中 · 等待前一个账号确认启动	Queued · Waiting for the previous account to confirm its launch
+正在首次启动 · 不计入崩溃重试次数	Starting for the first time · Does not count as a crash retry
+游戏已退出 · 	Game exited · 
+ 秒后重新加入	 s before rejoining
+尚未确认网页发出启动请求，请在该账号页面检查私服权限，并允许打开 Roblox。	No launch request confirmed. Check private server access on the account page and allow Roblox to open.
+此账号网页尚未启用自动启动。请只关闭该账号的浏览器窗口后重试，登录状态会保留。	This account browser has not enabled automatic launch. Close only that account browser window and retry; sign-in is kept.
+开启守护后直接打开所选账号浏览器，登录完成后自动加入私服；确认游戏启动后，自动关闭对应账号浏览器。	Start monitoring to open the selected account browsers. Signed-in accounts join the private server; each browser closes after its game process is confirmed.
+账号来自账号多开器。新开的账号浏览器禁用扩展，保留登录状态。未登录账号可直接在弹出的窗口登录；首次请允许浏览器打开 Roblox。	Accounts come from the account manager. New account browsers disable extensions and keep sign-in data. Sign in in the opened windows if needed, and allow Roblox to open on the first launch.
+正在打开账号浏览器 · 等待登录（最多 5 分钟）	Opening account browser · Waiting for sign-in (up to 5 minutes)
+ · 等待登录 	 · Waiting for sign-in: 
+等待登录超时，请在该账号浏览器完成登录后重新开启守护。	Sign-in timed out. Finish signing in in the account browser, then restart monitoring.
+正在关闭账号浏览器	Closing account browser
+账号浏览器已关闭	Account browser closed
+浏览器未关闭 · 可手动关闭	Browser still open · You can close it manually
+未启动：账号网页响应超时，请检查浏览器后重试。	Not started: The account page timed out. Check the browser, then retry.
+点击「启动并守护」即可：先检测所选账号的游戏进程，已运行的直接守护；缺少的自动打开账号网页并加入私服，确认游戏后关闭对应浏览器。	Click Start and monitor: check each selected account for a running game, monitor existing games, or open the account browser to join the private server. Close that browser after the game is confirmed.
+无需先到多开器启动账号或手动打开网页。首次自动确认账号身份，之后优先匹配游戏进程。新开的账号浏览器禁用扩展；未登录账号可在弹出的窗口登录，首次请允许打开 Roblox。	No manual browser or multi-instance launch is needed. The first use checks your account identity; later runs match it to game processes first. New account browsers disable extensions. Sign in in the opened window if needed, and allow Roblox to open.
+正在检测游戏进程与对应账号…	Checking game processes and account identities…
+正在自动打开账号网页 · 请完成登录（最多 5 分钟）	Opening account browser automatically · Sign in (up to 5 minutes)
+等待已有游戏退出 · 随后自动准备多开并启动此账号	Waiting for existing games to exit · Then automatically prepare multi-instance mode and start this account
+正在等待启动环境就绪 · 将自动重试	Waiting for the launch environment · Retrying automatically
+崩溃守护已自动准备多开 · 无需手动启动账号	Crash monitoring prepared multi-instance mode automatically · No manual account launch needed
+崩溃守护正在自动管理账号启动，请先停止守护再使用手动队列。	Crash monitoring is managing account launches. Stop monitoring before using the manual queue.
+
+浏览器选择	Browser selection
+刷新检测	Refresh
+自动选择（推荐）	Automatic (recommended)
+当前使用：	Using: 
+（未检测到）	 (not detected)
+ · 所选浏览器未安装，临时自动选择	 · Selected browser is unavailable; using an automatic fallback
+未检测到支持的浏览器，安装后可点击刷新检测。	No supported browser detected. Install a browser, then click Refresh.
+用于账号登录和多开网页；开始游戏仍使用本地客户端。切换浏览器后需要重新登录，原有账号资料会保留。	Used for account sign-in and separate account pages. Start game uses the local client. Sign in again after switching browsers; existing profiles are kept.
+Firefox 支持账号网页；崩溃守护需要另外安装 Edge 或 Chrome。	Firefox supports account pages. Install Edge or Chrome for crash recovery.
+Firefox 支持账号网页；崩溃守护改用：	Firefox supports account pages. Crash recovery uses: 
+（需要独立登录）	 (separate sign-in required)
+请先停止崩溃守护或账号队列，再切换浏览器。	Stop crash recovery or the account queue before switching browsers.
+浏览器保存失败：	Could not save browser selection: 
+浏览器选择无效。	Invalid browser selection.
+此账号的 Firefox 网页已打开，请在原窗口操作；重新打开目标前，请先关闭该账号的 Firefox 窗口。	This account's Firefox window is already open. Use the existing window, or close that account's Firefox window before opening a new target.
+崩溃守护需要 Edge、Chrome 或其他 Chromium 浏览器，请先安装。	Install Edge, Chrome or another Chromium browser to use crash recovery.
+未找到支持的浏览器，请安装 Edge、Chrome 或 Firefox 后刷新检测。	Install Edge, Chrome or Firefox, then refresh browser detection.
+账号浏览器未提供本地自动启动接口，请更新所选 Chromium 浏览器后重试。	The account browser did not expose its local automation interface. Update the selected Chromium browser and try again.
+先退出已有 Roblox，再启用多开服务。每个选中账号会使用所选浏览器的独立资料打开官方页面；在各页面手动登录并点击 Play，游戏仍由本机 Roblox 客户端运行。	Close existing Roblox instances before enabling multiple instances. Each account opens an isolated profile in the selected browser. Sign in and click Play on each page; the game runs in the local Roblox client.
+选择账号，用各自的浏览器资料登录或进入 Roblox。	Select accounts to sign in or open Roblox using separate browser profiles.
+独立浏览器账号	Separate browser profile
+首次登录后，请在各账号的官方页面点击 Play。	After signing in, click Play on the Roblox page for each account.
+账号设置	Account settings
+备注名称	Display alias
+Roblox 用户名或用户 ID	Roblox username or user ID
+用于显示公开头像和用户名。留空时优先使用已确认的账号身份。	Shows the public avatar and username. Leave blank to use a verified account identity.
+移除资料	Remove profile
+移除选中的账号资料？浏览器登录资料会保留。	Remove selected account profiles? Browser sign-ins are kept.
+正在读取 Roblox 公开资料…	Loading the public Roblox profile…
+偏好已保存。	Preferences saved.
+扩展	Extensions
+安装和管理 Rain Strap 的附加工具。	Install and manage add-ons for Rain Strap.
+游戏画面滤镜 · v1.0.0.5 · 简体中文	Graphics filters · v1.0.0.5 · Simplified Chinese
+独立屏幕滤镜，包含调色、锐化、泛光和景深预设。进入 Roblox 后启用，按 F8 显示或隐藏设置。	Standalone screen filters for color, sharpening, bloom and depth of field. Join Roblox first and press F8 to show or hide settings.
+安装	Install
+启用	Enable
+停用	Disable
+项目主页	Project page
+正在停用…	Stopping…
+运行中	Running
+已安装	Installed
+未安装	Not installed
+将 RiShade-zh-r3.exe 放到 Rain Strap 同一目录后，即可安装。	Place RiShade-zh-r3.exe next to Rain Strap to install it.
+RiShade 安装包校验失败，请使用本版配套的中文扩展。	RiShade package verification failed. Use the Chinese add-on supplied with this release.
+正在校验并安装 RiShade…	Verifying and installing RiShade…
+RiShade 中文版已安装。	RiShade (Chinese) is installed.
+请先打开 Roblox 游戏，再启用 RiShade。	Open a Roblox game before enabling RiShade.
+RiShade 提前退出，请确认游戏窗口已打开。	RiShade exited early. Check that the game window is open.
+RiShade 已停用。	RiShade is disabled.
+按 F8 显示或隐藏滤镜设置。	Press F8 to show or hide filter settings.
+无法启动 RiShade。	RiShade could not start.
+启用失败：	Could not enable:
+停用失败：	Could not disable:
+管理分辨率、浏览器、关联软件与 Roblox 音量。	Manage resolution, browser, linked apps, and Roblox audio.
+关联软件启动	Launch linked apps
+Roblox 窗口打开后，自动启动名单里的软件。	Open these apps automatically when the Roblox window appears.
+添加软件…	Add apps…
+选择关联软件	Choose linked apps
+Windows 程序|*.exe	Windows programs|*.exe
+点击「添加软件」选择要一起打开的 EXE。	Select Add apps to choose the EXE files to open alongside Roblox.
+无法添加软件，请检查所选 EXE 和配置文件。	Could not add apps. Check the selected EXE files and preferences.
+无法保存关联软件名单。	Could not save the linked apps list.
+请选择有效的 EXE 程序。	Choose a valid EXE file.
+关联软件名单无效。	Invalid linked apps list.
+关联软件名单有重复程序。	The linked apps list contains duplicates.
+Roblox 窗口已打开 · 正在打开关联软件…	Roblox is open · Launching linked apps…
+Roblox 已启动。以下关联软件未能打开：	Roblox opened. These linked apps could not start: 
+点击小面板的开始游戏，打开本地 Roblox 客户端。	Click Start game on the compact panel to open the local Roblox client.
+分辨率	Resolution
+切换 Windows 主显示器的分辨率。画面是否拉伸由显卡或显示器的缩放设置决定。	Change the resolution of the primary Windows display. Stretching depends on GPU or monitor scaling.
+运行 Roblox 时自动切换	Switch automatically while Roblox is running
+试用分辨率	Test resolution
+最高刷新率预设	Highest refresh rate presets
+自定义分辨率和刷新率	Custom resolution and refresh rate
+宽度（最低 800）	Width (min. 800)
+高度（最低 600）	Height (min. 600)
+刷新率 Hz（最低 10）	Refresh rate Hz (min. 10)
+请输入有效整数，最低为 800 × 600、10 Hz。	Enter whole numbers of at least 800 × 600 and 10 Hz.
+显示驱动不支持所选分辨率和刷新率。	The display driver does not support the selected resolution and refresh rate.
+保留分辨率	Keep resolution
+恢复原分辨率	Restore original resolution
+已保留分辨率，退出 Rain Strap 时恢复。	Resolution kept. It will be restored when Rain Strap closes.
+当前分辨率	Current resolution
+当前已使用所选分辨率。	The selected resolution is already in use.
+已切换分辨率，所有 Roblox 窗口关闭后恢复。	Resolution changed. It will be restored after all Roblox windows close.
+请在 15 秒内确认，超时将恢复原分辨率。	Confirm within 15 seconds or the original resolution will be restored.
+已结束分辨率切换。	Resolution session ended.
+无法读取主显示器分辨率。	Could not read the primary display resolution.
+Windows 无法切换到所选分辨率。	Windows could not switch to the selected resolution.
+帧率上限	Frame rate cap
+拖动可选 5–360 FPS，最右侧为不限。更高的数值可以直接输入。	Drag to select 5–360 FPS. The far right requests no cap. Enter higher values directly.
+应用帧率	Apply frame rate
+不限	Unlimited
+请输入至少 5 的整数，或输入 0 表示不限。	Enter an integer of at least 5, or enter 0 to request no cap.
+本地帧率设置已写入，下次启动 Roblox 后以客户端实际支持为准。	Local frame rate setting saved. The Roblox client determines the supported cap on next launch.
+Roblox 尚未生成帧率设置。请先在游戏内保存一次画质设置。	Change and save a graphics setting in Roblox first so it creates the frame rate preference.
+Roblox 设置文件过大。	The Roblox settings file is too large.
+Roblox 帧率设置无效。	The Roblox frame rate setting is invalid.
+Roblox 帧率与画质	Roblox frame rate and graphics
+Roblox 默认	Roblox default
+游戏内画质	In-game graphics
+最大帧率	Maximum frame rate
+「无上限」写入本地设置，Roblox 仍可能限制为 240 FPS。	Unlimited writes a local setting. Roblox may still cap the game at 240 FPS.
+无上限	Unlimited
+保持现有画质	Keep current quality
+最低画质（1 格）	Lowest quality (level 1)
+自动画质	Automatic quality
+最低档可减轻渲染负载，适合低配置或多开。	Lowest quality reduces rendering load on slower PCs or with multiple clients.
+应用帧率与画质	Apply frame rate and quality
+读取游戏设置	Read game settings
+检测到旧版帧率值 {0}。选择支持的档位并点击应用以修复。	Found legacy frame rate value {0}. Choose a supported rate and apply to repair it.
+文件中的帧率上限为 {0}。	Frame rate cap in the settings file: {0}.
+已保存 {0}。重新启动 Roblox 后测帧。	Saved {0}. Restart Roblox before measuring FPS.
+请先打开 Roblox Player 一次并正常退出，以生成游戏设置。	Open Roblox Player once and close it normally to generate game settings.
+请先关闭所有 Roblox Player 窗口，再应用设置。	Close all Roblox Player windows before applying settings.
+Roblox 设置写入后发生变化，请重新读取。	The Roblox settings changed after saving. Reload the game settings.
+无法识别 Roblox Player 设置文件。	The Roblox Player settings file could not be recognized.
+Roblox 设置字段格式异常 · 	Unexpected Roblox setting format · 
+请先关闭所有 Roblox Player 窗口。	Close all Roblox Player windows first.
+开启自重启	Enable auto-restart
+启动自重启	Start auto-restart
+私人服务器链接	Private server link
+粘贴 Roblox 生成的私人服务器链接	Paste the private server link generated by Roblox
+快速（0.35 秒）	Fast (0.35 seconds)
+1 秒	1 second
+私服链接（可选）	Private server link (optional)
+填入后，勾选的账号将尝试进入同一私服。	Selected accounts will try to join this private server.
+新账号请先用「登录选定账号」完成官网登录。	Use Sign in selected accounts to sign in to Roblox first.
+Roblox 私服页面返回 404。请在该账号的网页检查链接是否有效、是否有访问权限。	The Roblox private server page returned 404. Check the link and this account's permissions.
+Roblox 未能打开该私服。请在该账号的网页检查链接或访问权限。	Roblox could not open this private server. Check the link and this account's permissions.
+多开启动间隔必须为快速档或 1～30 秒。	Choose Fast or an interval from 1 to 30 seconds.
+多开私服链接设置无效。	Invalid account queue private server link.
+私服快捷启动需要 Edge、Chrome 或其他 Chromium 浏览器。请在启动设置切换浏览器，并在对应账号资料登录。	Quick private server launch requires a Chromium browser. Choose one in launch settings and sign in to each profile.
+正在打开账号网页 · 如有提示，请登录或允许打开 Roblox。	Opening account page · Sign in or allow Roblox if prompted.
+正在启动私人服务器…	Opening private server…
+等待新客户端与账号确认…	Waiting for the new client and account…
+未确认此账号进入游戏，网页已保留。	Game launch could not be confirmed. The account page remains open.
+已进入游戏，账号浏览器已关闭。	Game opened and account browser closed.
+已进入游戏，账号网页可手动关闭。	Game opened. You can close the account page.
+浏览器响应超时，请检查账号网页。	Browser timed out. Check the account page.
+账号网页或客户端暂不可用，请检查后重试。	The account page or game client is unavailable. Check it and retry.
+保存后，在多开服务里点击「启动自重启」。	After saving, choose Start auto-restart under Multi-instance.
+在各账号的设置里开启自重启并填写私服链接。	Enable auto-restart and enter a private server link in each account's settings.
+请先在账号设置中开启自重启。	Enable auto-restart in account settings first.
+守护会在账号的 Roblox 进程退出后重新连接私服。手动退出游戏前，先停止守护。	Auto-restart rejoins the private server when the account's Roblox process exits. Stop monitoring before quitting the game manually.
+分辨率偏好无效。	The resolution preference is invalid.
+开始游戏时优先加入空位较多的服务器	Prefer servers with more open slots on launch
+按空位数排序。游戏延迟请在 Roblox 内查看。	Sorted by open slots. Check latency in Roblox.
+查询沿用 Windows 的代理设置。仅加速 Roblox 进程的模式可能不会转发这次查询。	The lookup follows Windows proxy settings. Accelerators that route only Roblox may leave this lookup on the system connection.
+查询沿用 Windows 代理。指定区服时，地区来自 RoValra 索引。	Lookups follow the Windows proxy. Region data comes from RoValra.
+区服	Server region
+全部区服	All regions
+新加坡	Singapore
+日本	Japan
+马来西亚	Malaysia
+印度尼西亚	Indonesia
+印度	India
+澳大利亚	Australia
+美国	United States
+英国	United Kingdom
+德国	Germany
+法国	France
+荷兰	Netherlands
+巴西	Brazil
+请选择有效区服。	Choose a valid server region.
+RoValra 地区索引暂不可用。	The RoValra region index is unavailable.
+正在查询所选区服…	Looking up servers in the selected region…
+地区索引暂无该游戏的候选服务器。	The region index has no candidates for this game.
+ 个区服候选 · 人数以 Roblox 列表为准。	 regional candidates · Player counts are provided by Roblox.
+ 个区服候选 · Roblox 人数暂不可用。	 regional candidates · Roblox player counts are temporarily unavailable.
+人数待确认	Player count unconfirmed
+收藏夹	Favorites
+上一页	Previous
+下一页	Next
+悬停游戏卡片并点击星标，即可添加收藏。	Hover over a game and click the star to save it.
+收藏游戏	Add game to favorites
+取消收藏	Remove from favorites
+收藏保存失败：	Could not save favorites: 
+收藏夹数据无效。	Invalid favorites data.
+Windows 代理	Windows proxy
+系统网络	System connection
+输入 Roblox 游戏名称	Enter a Roblox game name
+游戏名称	Game name
+名称、游戏 ID 或 Roblox 链接	Name, game ID or Roblox link
+公开服务器	Public servers
+小面板启动时优选此游戏	Choose servers for this game from the launch panel
+无法保存启动偏好。	Could not save the launch preference.
+无法保存区服偏好。	Could not save the region preference.
+无法启动 Roblox，请重试。	Could not start Roblox. Try again.
+搜索游戏	Search games
+热门游戏	Popular games
+游戏搜索结果	Game search results
+正在读取 Roblox 游戏列表…	Loading games from Roblox…
+暂时无法读取 Roblox 游戏列表，请检查搜索内容后重试。	Could not load games. Check the search and try again.
+没有找到游戏。试试其他名称，或直接填写游戏 ID。	No games found. Try another name or enter a game ID.
+ 人在线	 playing
+在线人数暂无	Player count unavailable
+暂无封面	Cover unavailable
+所选游戏	Selected game
+自定义游戏资源、浏览社区模组并管理已导入的资源包。	Customize game assets, browse community mods, and manage imported packs.
+查找模组	Find mods
+模组浏览器	Browse client files
+模组包	Mod packs
+我的模组	My mods
+Player 和 Studio	Player and Studio
+将模组应用到	Apply mods to
+请先关闭 Player 和 Studio。Roblox 更新版本后，可重新应用已启用的模组。	Close Player and Studio first. Reapply your enabled mods after Roblox updates.
+叠加层	Overlays
+管理 Rain Strap 现有的游戏滤镜、歌词和画面背景。	Open Rain Strap’s filter, lyrics, and background settings.
+RiShade 滤镜	RiShade filters
+桌面歌词	Desktop lyrics
+光标	Cursors
+Roblox 默认光标	Default Roblox cursor
+经典箭头	Classic arrow
+准星圆点	Crosshair dot
+使用光标样式	Use cursor style
+Studio 拖动光标	Studio drag cursor
+新建光标组	New cursor set
+自定义光标组	Custom cursor set
+光标使用透明 PNG。在「我的模组」可以切换已保存的光标组。	Use transparent PNGs for cursors. Switch saved cursor sets in My mods.
+声音	Sounds
+经典死亡音效	Classic death sound
+自定义死亡音效	Custom death sound
+游戏使用自带死亡音效时，替换会在应用后生效。	This replacement applies to experiences that use the built-in death sound.
+个性化	Personalization
+导入表情字体	Import emoji font
+使用默认表情	Use default emoji
+表情字体作用于 Roblox 的 Twemoji 字体资源。	This replaces the Roblox Twemoji font asset.
+单张图片天空盒	Single-image skybox
+六面天空盒	Six-face skybox
+自定义天空盒	Custom skybox
+天空盒替换客户端默认天空，游戏自带天空盒时仍以游戏内设置为准。	This replaces the client’s default sky. Experiences can supply their own skybox.
+游戏字体	Game fonts
+游戏字体预设	Game font preset
+Minecraft 像素体（Monocraft）	Minecraft pixel font (Monocraft)
+平滑中文（思源黑体）	Smooth Chinese (Source Han Sans)
+选择本地字体	Choose local font
+下载预设字体	Download preset
+使用字体	Use font
+字体切换失败：	Font switch failed: 
+PNG 或 JPEG 图片	PNG or JPEG image
+选择图片	Choose image
+已选择图片	Image selected
+请选择全部六张图片。	Choose all six images.
+请至少选择一张图片。	Choose at least one image.
+添加模组	Add mod
+搜索已导入的模组	Search imported mods
+打开所选模组	Open selected mod
+模组已更改，应用后生效。	Mod changed. Apply to make it active.
+没有匹配的模组。	No matching mods.
+还没有模组。可以导入 ZIP，或到「模组包」查找。	No mods yet. Import a ZIP or open Mod packs.
+未找到所选 Roblox 客户端。	The selected Roblox client could not be found.
+所有分类	All categories
+游戏文件	Game files
+界面模组	Interface mods
+皮肤	Skins
+默认排序	Default order
+最新发布	Newest
+最近更新	Recently updated
+按名称排序	Sort by name
+搜索社区模组	Search community mods
+搜索模组	Search mods
+打开来源网页	Open source website
+加载更多	Load more
+从链接导入 ZIP	Import ZIP from a URL
+填写 HTTPS ZIP 直链	Enter a direct HTTPS ZIP URL
+请输入至少两个字符。	Enter at least two characters.
+正在读取社区模组…	Loading community mods…
+暂时无法读取社区目录。请重试搜索，或打开来源网页。	Could not load the catalog. Retry or open the source website.
+原页	Source page
+没有找到模组。	No mods found.
+正在下载模组…	Downloading mod…
+已取消下载。	Download canceled.
+此模组没有可直接导入的 ZIP，请到原页查看。	This mod has no directly importable ZIP. Open its source page.
+此模组提供多个 ZIP，请在原页选择版本后再导入。	This mod offers multiple ZIP files. Choose a version on its source page.
+图片超过 16 MB。	The image exceeds 16 MB.
+天空盒图片宽高不能超过 4096 像素。	Skybox images must be at most 4096 pixels on either side.
+字体超过 16 MB。	The font exceeds 16 MB.
+音效超过 16 MB。	The sound exceeds 16 MB.
+模组文件必须位于 content 目录或受支持的纹理目录。	Mod files must be in content or a supported texture directory.
+默认表情（Twemoji）	Default emoji (Twemoji)
+Windows 表情	Windows emoji
+自定义表情字体	Custom emoji font
+使用表情样式	Use emoji style
+捐赠我	Donate
+捐赠	Donate
+启动 Roblox	Launch Roblox
+打开 Roblox Studio	Open Roblox Studio
+已请求打开 Roblox Studio。	Opening Roblox Studio.
+请先安装官方 Roblox Studio。	Install Roblox Studio first.
+无法启动 Roblox Studio。	Could not start Roblox Studio.
+打开 Studio 失败：	Studio launch failed: 
+无法打开爱发电主页：	Could not open Afdian: 
+资源模组 › 叠加层	Resource mods › Overlay
+调节游戏画面，或在游戏窗口上显示时钟和准星。	Adjust the game image or show a clock and crosshair.
+打开叠加层	Open overlay
+设置屏幕颜色、平滑效果、时钟与准星。	Adjust colors and smoothing, or show a clock and crosshair.
+返回模组	Back to mods
+屏幕颜色	Screen color
+100 为正常。	100 is neutral.
+色温	Color temperature
+负值偏冷，正值偏暖。	Negative is cooler. Positive is warmer.
+平滑和帧	Smoothing and frames
+使用画面后处理平滑边缘。	Smooth edges with post-processing.
+动态模糊	Motion blur
+运动区域按所选强度保留短暂残影。	Blend moving areas with the previous frame.
+轻度	Light
+中度	Medium
+强	Strong
+FXAA 轻度	FXAA Light
+FXAA 标准	FXAA Standard
+帧生成	Frame generation
+实验性 2× 插帧，会增加一帧采集延迟。	Experimental 2× interpolation adds one frame of capture latency.
+显示生成帧	Show generated frame count
+在游戏画面角落显示实际生成的帧数。	Show the generated frame count in the game window.
+色盲辅助	Color vision assistance
+调整颜色以加强区分。	Adjust colors to improve distinction.
+红色辨识	Red distinction
+绿色辨识	Green distinction
+蓝色辨识	Blue distinction
+辅助强度	Strength
+游戏内工具	In-game tools
+时钟	Clock
+在游戏右上角显示时间。	Show the time in the top-right corner.
+时区	Time zone
+系统时区	System time zone
+24 小时制	24-hour clock
+准星	Crosshair
+在 Roblox 窗口中心显示。	Show in the center of the Roblox window.
+准星尺寸	Crosshair size
+准星颜色	Crosshair color
+十字	Cross
+圆点	Dot
+白色	White
+亮绿	Bright green
+浅蓝	Light blue
+红色	Red
+启用 RiShade	Enable RiShade
+停用 RiShade	Disable RiShade
+安装 RiShade	Install RiShade
+请先安装本版配套的 RiShade。	Install the matching RiShade build first.
+重置叠加层设置	Reset overlay settings
+叠加层设置无效。	Invalid overlay settings.
+叠加层设置已保存。	Overlay settings saved.
+启动面板	Launch panel
+背景雨（大面板左侧）	Background rain (settings sidebar)
+雨滴大小	Raindrop size
+雨滴下落速度	Rain speed
+启动面板字体	Launch panel font
+跟随启动器字体	Use launcher font
+独立设置启动面板配色	Use custom launch panel colors
+面板起始色	Panel gradient start
+面板结束色	Panel gradient end
+雨幕光晕	Rain glow
+启动按钮颜色	Launch button color
+启动面板文字	Launch panel text
+启动面板字体无效。	Invalid launch panel font.
+画面选项由 RiShade 处理。保存设置后，进入 Roblox 并启用滤镜。	RiShade handles the image effects. Save your settings, enter Roblox and enable the filter.
+听小雨打个招呼	Say hello to Xiaoyu
+我是小雨	I’m Xiaoyu
+仅白名单 FFlags	Allowlisted FFlags only
+应用 FFlags 时使用此设置。	This setting takes effect when you apply FFlags.
+关闭白名单限制？	Turn off the allowlist filter?
+再次确认关闭白名单限制	Confirm turning off the allowlist filter
+免责声明：Roblox 可能忽略非白名单 FFlags。使用不符合 Roblox 规则的配置可能导致游戏异常或账号处罚。继续前请确认你了解这些风险。	Disclaimer: Roblox may ignore FFlags outside its allowlist. Configurations that violate Roblox rules may cause game issues or account penalties. Continue only if you understand the risks.
+免责声明：关闭后，Rain Strap 可将非白名单 FFlags 写入本地配置。你需自行确认所用配置符合 Roblox 规则，并承担由此产生的账号限制、封禁或运行异常等后果。Rain Strap 作者不负责处理 Roblox 的处罚或解封。	Disclaimer: With the filter off, Rain Strap can write FFlags outside the allowlist to your local configuration. You are responsible for checking that your settings comply with Roblox rules and for any resulting account restrictions, bans, or game issues. The Rain Strap author does not handle Roblox penalties or ban appeals.
+继续确认	Continue
+确认关闭	Confirm
+仅白名单 FFlags 已开启。其他标志只保留在 JSON 草稿中。	Allowlist filter on. Other flags are kept in the JSON draft.
+仅白名单 FFlags 已关闭。是否生效由 Roblox 客户端决定。	Allowlist filter off. The Roblox client decides which flags take effect.
+草稿中的标志均不在白名单内。	The draft contains only flags outside the allowlist.
+ · 已跳过 	 · Skipped 
+ 项非白名单 FFlags	 FFlags outside the allowlist
+你好我是小雨 谢谢你喜欢我的启动器	Hi, I’m Xiaoyu. Thanks for liking my launcher!
+返回	Back
+搜索歌曲或歌手	Search songs or artists
+账号	Account
+正在播放	Now playing
+管理	Manage
+导入	Import
+暂无歌曲	No track selected
+搜索歌曲，或打开左侧歌单	Search for a song or open a playlist
+可在播放列表导入 LRC 歌词	Import LRC lyrics from the queue
+搜索结果	Search results
+正在搜索…	Searching…
+没有找到匹配的歌曲	No matching songs
+搜索超时，请重试。	Search timed out. Try again.
+收藏	Save
+无法打开默认浏览器。	Could not open the default browser.
+网易云扫码登录	Sign in to NetEase
+网易云歌单	NetEase playlists
+正在读取歌单…	Loading playlist…
+正在确认登录…	Checking sign-in…
+扫码登录后可查看网易云歌单。	Scan the QR code to view your NetEase playlists.
+双击歌单查看歌曲	Double-click a playlist to view its tracks
+这个账号还没有歌单	This account has no playlists
+无法读取网易云数据。	Could not retrieve NetEase data.
+无法读取网易云数据。请确认已安装 Microsoft Edge WebView2 运行时。	Could not retrieve NetEase data. Check that Microsoft Edge WebView2 Runtime is installed.
+更换封面	Change cover
+选择歌单封面	Choose playlist cover
+歌单封面已更新。	Playlist cover updated.
+封面图片不能超过 10 MB。	Playlist cover must be 10 MB or smaller.
+播放全部	Play all
+展开播放页	Expand player
+收起播放页	Collapse player
+从选中歌词播放	Play from selected lyric
+QQ 音乐扫码登录	Sign in to QQ Music
+正在打开 QQ 音乐登录页…	Opening the QQ Music sign-in page…
+点击「账号」可重新打开 QQ 音乐登录页。	Click Account to reopen the QQ Music sign-in page.
+请安装 Microsoft Edge WebView2 运行时后重试 QQ 音乐登录。	Install Microsoft Edge WebView2 Runtime, then try signing in to QQ Music again.
+无法打开 QQ 音乐登录页，请检查网络后重试。	Could not open the QQ Music sign-in page. Check your connection and try again.
+QQ 音乐歌单	QQ Music playlists
+已登录	Signed in
+QQ 音乐歌单编号无效。	The QQ Music playlist ID is invalid.
+QQ 音乐未授权播放这首歌。	QQ Music did not grant playback for this track.
+请用手机 QQ 扫码并确认登录。	Scan with QQ on your phone to sign in.
+无法读取 QQ 音乐歌单。	Could not load the QQ Music playlist.
+无法读取 QQ 音乐账号或歌单，请重试。	Could not load your QQ Music account or playlists. Try again.
+导入音乐	Import music
+专辑	Album
+歌手	Artist
+歌曲	Song
+酷狗音乐歌单	KuGou Music playlists
+酷狗音乐扫码登录	Sign in to KuGou Music
+用酷狗音乐扫码	Scan with KuGou Music
+刷新二维码	Refresh QR code
+正在获取二维码…	Loading QR code…
+请用酷狗音乐 App 扫描二维码	Scan the QR code with the KuGou Music app.
+已扫码，请在手机上确认登录	Code scanned. Confirm sign-in on your phone.
+二维码已过期，请刷新。	The QR code expired. Refresh to try again.
+酷狗扫码请求失败，请刷新重试。	Could not start KuGou sign-in. Refresh to try again.
+重新扫码	Scan again
+扫码登录后可查看酷狗歌单。	Scan to sign in and view your KuGou playlists.
+无法读取酷狗音乐账号或歌单，请重试或重新扫码。	Could not load your KuGou account or playlists. Retry or scan again.
+无法读取酷狗歌单，请检查登录状态后重试。	Could not load the KuGou playlist. Check your sign-in and try again.
+酷狗当前只授予试听权限。请检查账号是否拥有此歌曲的播放权限。	KuGou granted preview access only. Check your account's playback access for this track.
+酷狗未授权播放这首歌，请检查登录状态和歌曲权限。	KuGou did not grant playback for this track. Check your sign-in and track access.
+酷狗连接失败，请稍后重试。	Could not connect to KuGou. Try again later.
+酷狗暂未返回数据，请检查网络或重新扫码。	KuGou returned no data. Check your connection or scan again.
+Rain Strap 源码采用 GNU GPL v3 发布。第三方组件适用各自的许可证。	Rain Strap source code is released under GNU GPL v3. Third-party components retain their own licenses.
+Rain Strap 由社区独立开发，与 Roblox Corporation 无隶属关系。音乐内容和播放权限由对应平台提供。	Rain Strap is an independent community project unaffiliated with Roblox Corporation. Music services provide their own content and control playback access.
+GitHub 源码	Source on GitHub
+第三方许可	Third-party licenses
+无法打开浏览器。可以复制链接后手动访问。	Could not open the browser. Open the link manually.

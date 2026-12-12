@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 1024 1024" fill="none">
+  <title>Rain Strap 云雨图标</title>
+  <desc>沿用第四版 Roblox 底板、云层与雨滴，仅移除 Q、Y 字母并补完整云层。</desc>
+  <defs>
+    <linearGradient id="base" x1="289" y1="156" x2="724" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#D1D5DD" /><stop offset=".53" stop-color="#BFC6D0" /><stop offset="1" stop-color="#ADB7C5" /></linearGradient>
+    <linearGradient id="base-rim" x1="259" y1="120" x2="796" y2="935" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".40" /><stop offset="1" stop-color="#728097" stop-opacity=".18" /></linearGradient>
+    <linearGradient id="cloud" x1="394" y1="110" x2="486" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" /><stop offset=".49" stop-color="#F1F3F6" /><stop offset="1" stop-color="#D1D7DF" /></linearGradient>
+    <linearGradient id="cloud-shade" x1="403" y1="352" x2="445" y2="499" gradientUnits="userSpaceOnUse"><stop stop-color="#B6BFCC" stop-opacity="0" /><stop offset="1" stop-color="#AEB8C7" stop-opacity=".21" /></linearGradient>
+    <linearGradient id="rain" x1="242" y1="552" x2="364" y2="806" gradientUnits="userSpaceOnUse"><stop stop-color="#E3F7FF" stop-opacity=".40" /><stop offset=".50" stop-color="#BADEEE" stop-opacity=".31" /><stop offset="1" stop-color="#B4D9EB" stop-opacity=".22" /></linearGradient>
+    <linearGradient id="rain-edge" x1="244" y1="555" x2="349" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".56" /><stop offset=".65" stop-color="#F1FBFF" stop-opacity=".36" /><stop offset="1" stop-color="#FFFFFF" stop-opacity=".16" /></linearGradient>
+    <path id="cloud-shape" d="M259 496C205 506 163 486 148 454C134 426 145 398 175 376C173 340 190 308 219 289C212 242 228 195 263 158C303 116 352 104 399 114C451 123 497 144 534 171C551 183 564 197 575 212C613 187 657 184 696 201C739 221 765 256 769 296C790 320 792 349 776 374C756 404 718 418 678 414C646 435 610 437 577 430C535 442 500 432 472 416C438 445 405 464 365 478C328 492 292 500 259 496Z" />
+    <clipPath id="cloud-clip"><use href="#cloud-shape" /></clipPath>
+    <filter id="base-shadow" x="30" y="40" width="980" height="970" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#53627A" flood-opacity=".07" /></filter>
+    <filter id="cloud-shadow" x="110" y="77" width="715" height="460" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#566780" flood-opacity=".09" /></filter>
+  </defs>
+  <g id="roblox-base" filter="url(#base-shadow)">
+    <path d="M160 168H864V872H160V168ZM397 405V635H627V405H397Z" transform="rotate(15 512 520)" fill="url(#base)" fill-rule="evenodd" />
+    <path d="M160 168H864V872H160V168ZM397 405V635H627V405H397Z" transform="rotate(15 512 520)" stroke="url(#base-rim)" stroke-width="1.5" />
+  </g>
+  <g id="cloud-layer">
+    <use href="#cloud-shape" fill="url(#cloud)" filter="url(#cloud-shadow)" />
+    <g clip-path="url(#cloud-clip)">
+      <path d="M143 422C212 454 284 437 352 412C396 394 437 368 467 342C506 380 548 393 591 382C632 399 673 388 708 371C740 371 768 355 794 334V524H135Z" fill="url(#cloud-shade)" />
+      <path d="M178 376C215 394 248 397 283 386M472 416C494 402 509 388 520 372" stroke="#B1BBC9" stroke-opacity=".09" stroke-width="1.5" />
+    </g>
+  </g>
+  <g id="rain-drops" fill="url(#rain)">
+    <path d="M219 575C220 566 231 566 230 575L209 697C208 705 200 711 200 702Z" />
+    <path d="M334 530C335 522 346 522 345 531L331 613C330 620 322 626 322 618Z" />
+    <path d="M291 716C292 708 303 708 302 717L288 795C287 802 279 807 279 799Z" />
+    <path d="M409 693C410 684 421 684 420 694L402 802C401 810 393 816 393 807Z" />
+    <path d="M220 576L201 699M335 531L323 615M292 717L280 796M410 694L394 804" stroke="url(#rain-edge)" stroke-width="1.35" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+#include <windows.h>
+1 ICON "rainstrap.ico"
+1 RT_MANIFEST "app.manifest"
+101 RCDATA "RainStrap.Core.exe"
+102 RCDATA "RainStrap.Core.exe.config"
+103 RCDATA "LICENSE"
+104 RCDATA "LICENSE.CORESTRAP"
+105 RCDATA "LICENSE.FISHSTRAP"
+106 RCDATA "LICENSE.FROSTSTRAP"
+107 RCDATA "LICENSE.KUGOUMUSICAPI"
+1 VERSIONINFO
+FILEVERSION 1,3,0,0
+PRODUCTVERSION 1,3,0,0
+FILEFLAGSMASK 0x3fL
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "FileDescription", "Rain Strap"
+   VALUE "FileVersion", "1.3.0.0"
+   VALUE "ProductName", "Rain Strap"
+   VALUE "LegalCopyright", "Copyright Qyuki_QAQ"
+   VALUE "Comments", "Rain Strap source code is available under GNU GPL v3 at github.com/Qyuki0907/RainStrap."
+   VALUE "ProductVersion", "v1.3"
+   VALUE "OriginalFilename", "RainStrap.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

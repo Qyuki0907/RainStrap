@@ -1,0 +1,8 @@
+/source/*.exe
+/source/*.res
+/source/music-webview.rsp
+/source/payload-hash.h
+/source/BackgroundAdjust.ps
+/source/test-output/
+/source/RainStrapData/
+/RainStrapData/
