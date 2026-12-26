@@ -1,5 +1,0 @@
-%rename endfile rainstrap_original_endfile
-
-*endfile:
-crtend.o%s
-
